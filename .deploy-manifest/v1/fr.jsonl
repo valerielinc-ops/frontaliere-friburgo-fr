@@ -769,7 +769,7 @@
 {"path":"fr/trouver-emploi-fribourg/4x8-teamplan-wartungstechniker-h-f-d-nestle-romont-ch","hash":"858b077b6f6d1f4775a1e0f6b0697e69732d7a8637b9b8607797af838f4debcb"}
 {"path":"fr/trouver-emploi-fribourg/5-apprenti-e-s-laborantin-e-s-cfc-orientation-chimie-etat-de-fribourg-ch","hash":"8730362fbcf1e6d59dd5a8c3656bcd9afde4d3f7c46f4306a9dc53ca4e45f898"}
 {"path":"fr/trouver-emploi-fribourg/5-apprentices-laborantine-e-s-cfc-orientamento-chimica-etat-de-fribourg-fribourg/","hash":"010aca13f560845e3163bcd5286bdde2c2125442ff9d3aa4f313f50f23d5e95b"}
-{"path":"fr/trouver-emploi-fribourg/60-psicologo-clinico-hopital-intercantonal-de-la-broye-hib-estavayer-le-lac/","hash":"43f02c5c1df4eae5d02079e083ed71e22f1a8c34cb1ed4675cf5754c9cfadd15"}
+{"path":"fr/trouver-emploi-fribourg/60-psicologo-clinico-hopital-intercantonal-de-la-broye-hib-estavayer-le-lac","hash":"50ff054500e26b0fdcb5b6efbbac9c551edfa86a4d4a22ddaa9cad8a89d589cc"}
 {"path":"fr/trouver-emploi-fribourg/60-psicologo-hopital-intercantonal-de-la-broye-hib-estavayer-le-lac-22d3790b/","hash":"ba34a887e58d6e96f6e8b1833abed37900da4bb290c4f672ed168e0572356a06"}
 {"path":"fr/trouver-emploi-fribourg/60-psychologe-hopital-intercantonal-de-la-broye-hib-estavayer-le-lac-c188e2f8/","hash":"0f916efc825c563ed2818f1ece166deef401a74922ea6d6e593a3d870ba716d8"}
 {"path":"fr/trouver-emploi-fribourg/60-psychologist-hopital-intercantonal-de-la-broye-hib-estavayer-le-lac-fd911bb4/","hash":"b535f38f6fe84e58ab98d540db55765f44db08479a6163c60558f4acfd5ac3e0"}
@@ -3169,7 +3169,7 @@
 {"path":"fr/trouver-emploi-fribourg/assistant-social-80-100-h-f-d-caritas-schweiz-fribourg-e2d91cc2","hash":"2ecd386d8feff7ba90187ce4640087465c8a0e8aa275a50928f9d7d5bb28a48c"}
 {"path":"fr/trouver-emploi-fribourg/assistant-social-80-100-h-f-d-caritas-schweiz-fribourg-f09b9204","hash":"85c41bcfa1db6b51071bf3c3ca7dc9839bd4faa2baf5c9364009775bec572759"}
 {"path":"fr/trouver-emploi-fribourg/assistant-social-80-100-h-f-d-caritas-schweiz-fribourg-f87b1ab8","hash":"75015246eff73eb68a8f91b583de4310867d8c7d6f68fd936a365b3ed5d29cbc"}
-{"path":"fr/trouver-emploi-fribourg/assistant-social-80-100-h-f-d-caritas-schweiz-fribourg-fcdf790d","hash":"68435d358cf36ac6ba324ba61afbb3444434aafe9a23409bc6df5a1f258f33db"}
+{"path":"fr/trouver-emploi-fribourg/assistant-social-80-100-h-f-d-caritas-schweiz-fribourg-fcdf790d","hash":"1b00e400c162c79104547844538bf357f70abe5de24383f31bffa936b6b17eaf"}
 {"path":"fr/trouver-emploi-fribourg/assistant-social-80-100-h-f-d-caritas-schweiz-luzern-208a7d49","hash":"88397169032751d7109b91ae452c457672b970da8d8dca43ed1d5a614b2d52ce"}
 {"path":"fr/trouver-emploi-fribourg/assistant-social-80-100-h-f-d-caritas-schweiz-luzern-2ffaefe0","hash":"cfbbf0b3a7a78b75ced54dcfbba124dc0964a25b9ee64c0200ac07b51d9254af"}
 {"path":"fr/trouver-emploi-fribourg/assistant-social-80-100-h-f-d-caritas-schweiz-luzern-400554e5","hash":"277b2498098699d986ac0b24e093d5521d6d7e28335d10fd948749a3fdbc0a9d"}
@@ -3314,13 +3314,11 @@
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-100-h-f-d-caritas-schweiz-fribourg-eb22bbb9","hash":"070f42124c456f5d532534e17243df44431eb87f9dce93e8ff885f907cc28a63"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-0r0iv2","hash":"2903699997c313e6a47be46ff37c54db8ab790eda2f841cb0ba230ef69e515bb"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-0r0iv2-d13a687e","hash":"12d68aeefe7be165a7143ca75106ed6ff9a8851bc66722e0aa4d68aa6cb33409"}
-{"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-0r0iv2-edfe2474","hash":"dde38fa8c485f9887c9c35e47b2ebb63c46f779ead30f5040938901c1acc84f3"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-0r0iv2-fb884f7d","hash":"4ff1930b6fc699c5f0bd76be547bc3f71e1a07b7ef2ff50661b0b2386e5a8ddc"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-a906lb","hash":"32147c1dbb0da3c913fa598c30a4fa75cfbe3b51097b808eb897e70b85bda6bc"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-v6jjvq","hash":"3d32cf1dc47df56c163fbcfdd11eb063ddb0374abb21575d11095cbbd6637de3"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-v6jjvq-e31f0f4a","hash":"ae2f407e929ec582b89c9ab2c04f3439666c22ecf3ddc0a7a053d6652b8fbeb6"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-v6jjvq-e62eae2d","hash":"99f1f4463ae91830c1f7a84e8997615f2cf0f1326224b90d2fe191c75c746112"}
-{"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-v6jjvq-e716181b","hash":"3bb999582fbb8f714c12ae3d5d6776c78c2353af1ae378e77a49f15435e81a52"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-zurich-113b217e","hash":"47f2cbeb6a76ba5fbd4d7da2e160d4a8845a84592d165b1df29f4d6966e75def"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-zurich-1c687fd8","hash":"909979c7e58f8e56aba2f4c563566f8f277a325462bdfddd7aefac6209614f7d"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-zurich-1f70cc80","hash":"d8f6ba9eb44f4b168956541324ae8d72774027190775f40bbf89f48a4f9004bb"}
@@ -3330,7 +3328,7 @@
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-zurich-5e844cdb","hash":"b17da9c3b94b45d8326d800a348993f4eb0bf812507aab7c4346deafa97f1174"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-zurich-6fb1435d","hash":"ab9fab040cb2230e3a9fb917088ebaeecd9d6dc9bed28506cee9a453d9febc03"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-zurich-7b38ff6c","hash":"f1bd36e86aa707168e6f4d3edf185519e298cbd3b29d4fe90ecfc0b705acb2a1"}
-{"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-zurich-8e71c9dd","hash":"09983a4f591f1a53489f27a507f8ba576debeb92eebf50af9b37a5b2ee8a6a39"}
+{"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-zurich-8e71c9dd","hash":"7ed8bc57564de442349539dfd9a373055ce4c8495078315e50ee5cf8206ed841"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-zurich-8f08a1b2","hash":"b52993c605bed0035d28f0b3f5307ac0b37633aa7d3dd61177785bdf0c6f8d47"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-zurich-935505c6","hash":"3877e02327fe39bc940d8250e19fd843c54a0fed974ff25bf3a091098842fa19"}
 {"path":"fr/trouver-emploi-fribourg/assistente-sociale-80-a-tempo-determinato-a-adliswil-zh-uomo-donna-caritas-schweiz-zurich-be9e018e","hash":"56ace3c092ceca06115510ef76bdd71d059cb8f7b2901d63043066c6e40c5932"}
@@ -4217,7 +4215,7 @@
 {"path":"fr/trouver-emploi-fribourg/cadre-d-etancheite-h-f-pemsa-fribourg/","hash":"7a93db33fae91e9ddb7d77e9f6e189dfa729fa93ada9ad4e3f868c266ea227eb"}
 {"path":"fr/trouver-emploi-fribourg/caissier-caissier-vendeur-vendeur-landi-h-f-d-landi-seeland-ag-murten/","hash":"9071a4457b68e160a1200fe521c8a05c1be5caed3e2db33ca00ba784acda980c"}
 {"path":"fr/trouver-emploi-fribourg/caissier-ere-jouets-100-manor-ag-fribourg/","hash":"7359058941376fc3cab2d03729082289bd6e2a6f005445e4d8a4a6b48e442354"}
-{"path":"fr/trouver-emploi-fribourg/caissier-otto-s-ag-dudingen","hash":"9354592d3c1fe66836ed88db4a824e45b14c9fa4c7a12a057310fe784cfabc19"}
+{"path":"fr/trouver-emploi-fribourg/caissier-otto-s-ag-dudingen","hash":"e23d619f0f1009b9946cb733bf4ccd645a677450c4953cc950b61e2813ae2b1f"}
 {"path":"fr/trouver-emploi-fribourg/caissiere-vendeuse-caissier-vendeur-topshop-f-h-d-landi-moleson-sarine-sa-chatel-saint-denis-1a839cca","hash":"b08ef486dc0da6bc38106be6a2c19224fbdfca48f3c263dc81993711853bb1bb"}
 {"path":"fr/trouver-emploi-fribourg/caissiere-vendeuse-caissier-vendeur-topshop-f-h-d-landi-moleson-sarine-sa-chatel-saint-denis-20b9497d/","hash":"a53d4c9203991a0440a786441506de07fe9fb882bafb47d2b8115950238713ee"}
 {"path":"fr/trouver-emploi-fribourg/caissiere-vendeuse-caissier-vendeur-topshop-f-h-d-landi-moleson-sarine-sa-chatel-saint-denis-2e5ac184","hash":"37703effded13ef436ae71c075e91a30cb7337f15a4d176225f68855cc121c43"}
@@ -4320,7 +4318,7 @@
 {"path":"fr/trouver-emploi-fribourg/capo-squadra-subsystems-engineering-m-w-x-liebherr-bulle","hash":"ad052d9a838ce93ec126617b6321f02b417fd9bbd92c426431eff162df588b1e"}
 {"path":"fr/trouver-emploi-fribourg/capo-squadra-taglio-di-pollame-groupe-micarna-courtepin","hash":"6cf2b1b8d98a1618a5284bdd421b629beb44ece9ded30bb53c816a1d97cc4075"}
 {"path":"fr/trouver-emploi-fribourg/capo-ufficio-etat-de-fribourg-fribourg","hash":"75fb8ec7f6d05777e6d29f70d61c4180e8b307dda58bdf17c614c2211d3e0fd1"}
-{"path":"fr/trouver-emploi-fribourg/capogruppo-dei-trasporti-interni-groupe-micarna-courtepin/","hash":"8bf3b3fa7207c26278ee8c51ea68a927a4f76f152f9788117b7e65ceab946e8a"}
+{"path":"fr/trouver-emploi-fribourg/capogruppo-dei-trasporti-interni-groupe-micarna-courtepin/","hash":"6790ed40035b94ad3b09513db5888484656699a52db815cb5e1e33161846c93d"}
 {"path":"fr/trouver-emploi-fribourg/capolavoro-di-gruppo-di-notte-m-f-x-cartier-manufacture-villars-sur-glane/","hash":"e26276929d104e4abb815e69e7f7801ebc9c9a05de3cbe74d3b1e756519ad1a6"}
 {"path":"fr/trouver-emploi-fribourg/caporeparto-a-officine-e-costruzioni-etat-de-fribourg-mont-vully/","hash":"f4b9aa9cdbd8fc0a0d4377a62c00a987d0613330b2be74e82bae479001e78bdb"}
 {"path":"fr/trouver-emploi-fribourg/caposquadra-edile-pemsa-fribourg","hash":"82c79b7e3f0a944a4c252a9bbe08f4adba699e764d384df30ececa7b9ac72d50"}
@@ -4520,16 +4518,14 @@
 {"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdd-de-12-a-18-mois-100-stellvertretende-oberarztin-24476ffc","hash":"32b87dc5dc1c61f9c8865e946dd3b57514e4258b041a050be6363f99ed61c2cb"}
 {"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdd-de-12-a-18-mois-100-stellvertretende-oberarztin-94273544","hash":"170895d51186267ff3c3fbdc5be554184f0ec3a1d1bc4e92844be0009a837bcf"}
 {"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdd-de-12-a-18-mois-100-stellvertretende-oberarztin-stellvertretenden-oberarzt-befristet-per-12-bis-18-monate-100-hopital-fribourgeois-hfr-fribourg","hash":"15e317c16488e7a7f6d78e989984a48064e889d5557afe91fbcabc0e1f1e3dd4"}
-{"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hfr-hopital-fribourgeois-fribourg-117cbb79","hash":"704fb4791cc70e0a25b929798162e2e8917f9073bee20e892dcdb894a3e56a4e"}
+{"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hfr-hopital-fribourgeois-fribourg","hash":"3dd0f8a15c5b2d2a6796c2924aefb6c4741c134bddf0dd66b5cca633f92517b7"}
+{"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hfr-hopital-fribourgeois-fribourg-117cbb79","hash":"453a9eb333f0d90ecede714b7cd574b972bcf4a834c4ff0a2af139b814731877"}
 {"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hfr-hopital-fribourgeois-fribourg-a2815071","hash":"a4ab673d4ee7f5028f0d6c88effa7bc06c036635d1f556ffa427404bf2e1c7c4"}
-{"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hfr-hopital-fribourgeois-fribourg-db03612d","hash":"4ca4a19a64d5034bfd95b8d15ce2aee6d8cd0b88a8acb60023180a03c5e8baa6"}
 {"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hfr-hopital-fribourgeois-fribourg-eb63bf0d","hash":"42f23cf05a90f78cade753f53c8ccd927896596d11eebb80c081955732daae9c"}
-{"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hfr-hopital-fribourgeois-fribourg/","hash":"a0d4d9aae57989f3a5f9f4b591c5c2131e4a19638970952f787a08e6c4c34746"}
+{"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hopital-fribourgeois-hfr-fribourg","hash":"569ae547301fa6c9a6759f6352304e598ec94b6f5b9ffebf1bb24c597a3922fc"}
 {"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hopital-fribourgeois-hfr-fribourg-17d115f5","hash":"0adeaacedb4605a0f70833731f8e049245bfa9032b59e61d2a1f3b8088412b90"}
 {"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hopital-fribourgeois-hfr-fribourg-2317b7aa","hash":"7f9d83d7238690c9c4400394e62e795ea699faf585aa6942ea7bc762d23102b0"}
 {"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hopital-fribourgeois-hfr-fribourg-9454c6dd","hash":"9855167ba48ec925876d5134b20f011192be21af8812ba528d0e600ff71f3e5f"}
-{"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hopital-fribourgeois-hfr-fribourg-f9b2d725","hash":"e3c3ea3c64010e4bff6e18ce50f5179cf984cca2dbb799e5e470e57d48bdf026"}
-{"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-cdi-de-12-a-18-mois-100-hopital-fribourgeois-hfr-fribourg/","hash":"0736b31188448fa6c91d94daa0a11b0bbdcf80c6a58af4f2e5123c680c8665af"}
 {"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-en-infectiologie-cdd-de-12-a-18-mois-100-stellvertretende","hash":"2fbdcb419e5ada599b3e80edaa7cad5795141df8db9dc019eb8380179ff4976e"}
 {"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-en-infectiologie-cdd-de-12-a-18-mois-100-vice-medico-senior-aggiunto-senior-infectiology","hash":"d9903aa70857bb6769e8ea144df38aa03dc00e4622e82ea8c0ea3a7f9373a3d6"}
 {"path":"fr/trouver-emploi-fribourg/chef-fe-de-clinique-adjoint-e-rfsm-marsens-unite-luna-rfsm-fribourg-marsens/","hash":"247742b62e20ebc3d9e9488649d1ecced7ca13b99616a3b5a0f035659fd6be5b"}
@@ -4904,7 +4900,7 @@
 {"path":"fr/trouver-emploi-fribourg/client-advisor-age-raiffeisen-montagny-pres-yverdon","hash":"486d2d91e84fddc9d053ab4f4adab9b955f6a1e028e4701493440c31a55c4aa8"}
 {"path":"fr/trouver-emploi-fribourg/clients-collaborateurs-services-de-qualite-40-manor-ag-fribourg-collaborateurtrice-service-clients","hash":"773c4fb660faab6fe6ecef54eecfe80b4b06995c6c58578974c00710cf6f1ca3"}
 {"path":"fr/trouver-emploi-fribourg/clients-de-services-de-collaboration-et-de-qualite-20-manor-ag-fribourg-collaborateurtrice-service-clients","hash":"c25a0be8ce6616147a38d45390b3cb1fdbddd1b690d1d82df4ed593ab3f9cadb"}
-{"path":"fr/trouver-emploi-fribourg/clinical-nurse-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg","hash":"d93ea5ab160e345738645770ea83b49222d8dcde15652f1cb08ca3b46450d2b5"}
+{"path":"fr/trouver-emploi-fribourg/clinical-nurse-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg","hash":"e368b0444f7e7b6b9f2f33c1515088a2a9f480675167beff5dc624e0c38e6809"}
 {"path":"fr/trouver-emploi-fribourg/clinical-nurse-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg-28646e0a","hash":"bbad3c64998b58ad1ac4be11913523c0b63d64c79bc9cf9becf14b92f78b9a29"}
 {"path":"fr/trouver-emploi-fribourg/clinical-nurse-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg-308454d5","hash":"c620314fdcc3a8dc22a6f8c06fce8b1881df93e341dd547606a9cc98ae2d57e4"}
 {"path":"fr/trouver-emploi-fribourg/clinical-nurse-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg-388a3b6b","hash":"44053a6526fb85d5acb77b5d2a92e0f5366cf54ca43eec8dd7b3a70483b41137"}
@@ -4962,7 +4958,6 @@
 {"path":"fr/trouver-emploi-fribourg/collaborateur-collaboratrice-transport-interne-recyclage-m-w-d-80-100-lidl-svizzera-sevaz","hash":"f49aba651e5c2445c34f9d501bd200a02d437a10595822336abb4185b4e36476"}
 {"path":"fr/trouver-emploi-fribourg/collaborateur-collaboratrice-transport-interne-recyclage-m-w-d-80-100-lidl-svizzera-sevaz-02fc9c69","hash":"9b7b5a7ea406265f0e73151ff57d62a39071dad54be8ea1988d69b068968b767"}
 {"path":"fr/trouver-emploi-fribourg/collaborateur-collaboratrice-transport-interne-recyclage-m-w-d-80-100-lidl-svizzera-sevaz-2vkrg0","hash":"6e1db3de0b32b252d8bbed5f5dd0c7ea9573ea071a380b15cc9f2f12e3610642"}
-{"path":"fr/trouver-emploi-fribourg/collaborateur-collaboratrice-transport-interne-recyclage-m-w-d-80-100-lidl-svizzera-sevaz-2vkrg0-b37912d0","hash":"ce986dd37d90363bad7e3faba2353f6b08565caaac037faa03fae28eb6021c80"}
 {"path":"fr/trouver-emploi-fribourg/collaborateur-collaboratrice-transport-interne-recyclage-m-w-d-80-100-lidl-svizzera-sevaz-2vkrg0-d4e51fd2","hash":"c28c13ce0e7891c6fd5639e53e603fa99deb71ea1ac009e3e92d72ac5d1aceb6"}
 {"path":"fr/trouver-emploi-fribourg/collaborateur-collaboratrice-transport-interne-recyclage-m-w-d-80-100-lidl-svizzera-sevaz-2vkrg0-db0de4ed","hash":"38abe8ad292ffb76523d33949638f62b5187e3a25a7c18402432e341c63f0118"}
 {"path":"fr/trouver-emploi-fribourg/collaborateur-collaboratrice-transport-interne-recyclage-m-w-d-80-100-lidl-svizzera-sevaz-2vkrg0-f4d35d10","hash":"10589ab0b4d5aaea5c73849ddd595bde33cf3edee9dc4f39ba5e514c1a436c19"}
@@ -5358,10 +5353,8 @@
 {"path":"fr/trouver-emploi-fribourg/collaborator-in-the-internal-service-for-the-general-planning-heritage-agency-of-fribourg-axa-svizzera-fribourg","hash":"2f6c1f4ba14705da0da9e10f1faaff6680888efcb119d7a2909e36e08a384dcf"}
 {"path":"fr/trouver-emploi-fribourg/collaborator-international-transport-recycling-collaborator-h-f-d-80-100-lidl-svizzera-sevaz-8131b19b","hash":"41a8ce07b465e6f9bd9ebfe87fe04291f46f3f1762374dcec9aa434cba584b0e"}
 {"path":"fr/trouver-emploi-fribourg/collaborator-international-transport-recycling-collaborator-h-f-d-80-100-lidl-svizzera-sevaz-b59d5994","hash":"3813f646735e920713418b427df1626bae2e7f7b540d488a8bb864df4bb66614"}
-{"path":"fr/trouver-emploi-fribourg/collaborator-international-transport-recycling-collaborator-h-f-d-80-100-lidl-svizzera-sevaz/","hash":"c1f417f526553f5f274fac6f88bf19e10e940ffa2228bb6716225015a848b2d1"}
 {"path":"fr/trouver-emploi-fribourg/collaborator-international-transport-recycling-collaborator-h-w-d-80-100-lidl-svizzera-sevaz-6f5eb95a","hash":"a92131c4a5093865d44ee9cc9d2ff8ecaad8adc760be2ce4bf51816ab1903c30"}
 {"path":"fr/trouver-emploi-fribourg/collaborator-international-transport-recycling-collaborator-h-w-d-80-100-lidl-svizzera-sevaz-e31b20d8","hash":"24ee6cb46954dba98cbed1d4eddc7fdcd4eab8803f2667f4e976475565d6dab4"}
-{"path":"fr/trouver-emploi-fribourg/collaborator-international-transport-recycling-collaborator-h-w-d-80-100-lidl-svizzera-sevaz/","hash":"6822e422b74940b78ac7a4a713f60787607deaad41080ca2ca93d19552092f3e"}
 {"path":"fr/trouver-emploi-fribourg/collaborator-reception-and-logistics-80-100-csd-12-months-suva-fribourg","hash":"4b4dc4294768ec165854fd221104b6f7d9b29d684bea3f27494e0653008b10de"}
 {"path":"fr/trouver-emploi-fribourg/collaborator-reception-and-logistics-80-100-csd-12-months-suva-fribourg-fribourg-1700-suisse","hash":"088074ad2a762151ffb5d93605293619c363f56023c2479ddacb0fceea3420cd"}
 {"path":"fr/trouver-emploi-fribourg/collaborator-sales-bijouterie-watches-20-manor-ag-fribourg-collaborateurtrice-vente-bijouterie","hash":"4342b295258a3c79244bcc9a45e720883fbb858741a0ef929312728357e2648d"}
@@ -5438,11 +5431,10 @@
 {"path":"fr/trouver-emploi-fribourg/collaboratore-di-vendita-parfumerie-50-manor-ag-fribourg-collaborateurtrice-vente-parfumerie","hash":"06f208b495b7e643f670586f7be4497103d2d11a0718f71978034a6699e3ce80"}
 {"path":"fr/trouver-emploi-fribourg/collaboratore-di-vendita-smart-wonderbox-80-manor-ag-fribourg","hash":"fc06b0ed158aea4dc6fad20300a6a58aeb9c820e2db6c6ec87cf60e07621116d"}
 {"path":"fr/trouver-emploi-fribourg/collaboratore-in-gestione-contabile-responsabile-contabile-etat-de-fribourg-fribourg/","hash":"de805f0b418529a22c61068601336fb985028429dfc90e7de511df44a2c20b65"}
+{"path":"fr/trouver-emploi-fribourg/collaboratore-international-transport-recycling-collaboratore-h-f-d-80-100-lidl-svizzera-sevaz","hash":"620de6541d6ec4aed13d55664d4329876662af32e61e079e0bd87541d8c7bd4f"}
 {"path":"fr/trouver-emploi-fribourg/collaboratore-international-transport-recycling-collaboratore-h-f-d-80-100-lidl-svizzera-sevaz-656f7a52","hash":"852a0125cff80f9a45ead8ea9a93b53d9852843ad7fdc44e2639eb76429e2aea"}
-{"path":"fr/trouver-emploi-fribourg/collaboratore-international-transport-recycling-collaboratore-h-f-d-80-100-lidl-svizzera-sevaz-6dc70f46","hash":"8cf43309e8032b05cf04e1924f917019ba640124758d407bab9a0a46e43285a1"}
 {"path":"fr/trouver-emploi-fribourg/collaboratore-international-transport-recycling-collaboratore-h-f-d-80-100-lidl-svizzera-sevaz-f386b456","hash":"21122443bb23e3eca6bf718ea2a74fc197f991c8c1f58be6d934123289a0dc5e"}
 {"path":"fr/trouver-emploi-fribourg/collaboratore-international-transport-recycling-collaboratore-h-f-d-80-100-lidl-svizzera-sevaz-f90f22e2","hash":"b4a9abfafc0c29d61c70fa2da9ea385a0e7985f8a87a201d38ff5bfaad676608"}
-{"path":"fr/trouver-emploi-fribourg/collaboratore-international-transport-recycling-collaboratore-h-f-d-80-100-lidl-svizzera-sevaz/","hash":"69994ade8885805f2d887e42a2f4ec89279d5f9232967e68c883cc5a7f8360ea"}
 {"path":"fr/trouver-emploi-fribourg/collaboratore-international-transport-recycling-collaboratore-m-f-d-60-100-lidl-svizzera-sevaz/","hash":"fb6c5e37eba5b225af12b85f8882c522481f47a4df02e76726d94561d52f9230"}
 {"path":"fr/trouver-emploi-fribourg/collaboratore-marketing-m-f-raiffeisen-bulle-0882c20e/","hash":"423c155ffed5c030e709d9815e0db4ece2d37dec36b811132bfadaf6d8a013ac"}
 {"path":"fr/trouver-emploi-fribourg/collaboratore-marketing-m-f-raiffeisen-bulle-19b3e853/","hash":"7f36e121879a8ddaee98d2a3760b63c81bc3f33a7e6e1296be83bbbc341fcd54"}
@@ -6407,7 +6399,7 @@
 {"path":"fr/trouver-emploi-fribourg/consulente-di-vendita-interno-per-materiali-di-ingegneria-civile-al-100-m-f-d-bms-building-materials-bulle-cef0f94f20/","hash":"f115e1b0693c7e9c8afbdf3d7a20f1e4141ce70ddbcee9aedda1801f722d0e17"}
 {"path":"fr/trouver-emploi-fribourg/consulente-di-vendita-interno-per-materiali-di-ingegneria-civile-al-100-m-f-d-bms-building-materials-bulle/","hash":"61bb0418e7e2aac125639ee20bd3791e30f9a1725617d4034855661ec95a9223"}
 {"path":"fr/trouver-emploi-fribourg/consulente-di-vendita-jumbo-jumbo-murten-1018e652","hash":"782f9b31cb6972968e4d9b6845c9143ce7cee0db06cc4ab9ccf0fe50d0542eaf"}
-{"path":"fr/trouver-emploi-fribourg/consulente-di-vendita-jumbo-jumbo-murten-b2e717eea2/","hash":"bcae58930c8703d06ce4d647aef58594daf0fb7f8e7c1f6c69da6012a0b2c7b2"}
+{"path":"fr/trouver-emploi-fribourg/consulente-di-vendita-jumbo-jumbo-murten-b2e717eea2/","hash":"263bea90463b81ece401d395f1430bf67eaf76afde2d5d783dee8de231b45f92"}
 {"path":"fr/trouver-emploi-fribourg/consulente-digitale-60-100-valiant-bank-ag-gumligen-bienne","hash":"c1d6cb912db4d157aeefe0b5aa4805a4eb5081db26802becb2d722dde0427983"}
 {"path":"fr/trouver-emploi-fribourg/consulente-digitale-in-inbound-60-100-valiant-bank-ag-gumligen-bienne","hash":"5852fc5c47bec486ba6ac896be42af3c52f935090ec7ded4dcb985cdafb51785"}
 {"path":"fr/trouver-emploi-fribourg/consulente-era-alla-clientela-raiffeisen-belfaux/","hash":"7f73df7b9074d45ce60179c90b0da28a65163e5e1d3d1b2f8b9d4851f55fffc6"}
@@ -7058,7 +7050,7 @@
 {"path":"fr/trouver-emploi-fribourg/diagnostica-meccatronica-tecnica-m-f-x-liebherr-bulle/","hash":"985e944f7bec9986737bccf1fe5ac1b6af89561e1c75e690ce763f1849fb339b"}
 {"path":"fr/trouver-emploi-fribourg/diagnostics-mechatronics-m-f-x-liebherr-bulle/","hash":"96837519bcbe307fbbf6d6f36238cc360cc15f5d00f2e9fb6cb3dbd86f9b7ad1"}
 {"path":"fr/trouver-emploi-fribourg/diagnostics-mechatronics-m-w-d-liebherr-bulle/","hash":"8853ce7346b5aa41534a91d8dab14a65cb3a881ed55fee829182a7ceae67e9f4"}
-{"path":"fr/trouver-emploi-fribourg/diagnostics-mechatronics-technician-m-f-x-liebherr-bulle/","hash":"7e6970b9fbfc417b378a904fa929158dce2621fdd89875c77a797012807ee96d"}
+{"path":"fr/trouver-emploi-fribourg/diagnostics-mechatronics-technician-m-f-x-liebherr-bulle/","hash":"3e7a0604bc29ece899f5d22576ba024d6465052b4af47ac21d2e3e2b0e015d89"}
 {"path":"fr/trouver-emploi-fribourg/diagnostics-technician-m-f-x-liebherr-bulle/","hash":"6655db7ff470d30212195b73993d73bf475c5312f06829fd9133422af391549e"}
 {"path":"fr/trouver-emploi-fribourg/diagnostiker-mechaniker-m-f-x-liebherr-bulle/","hash":"cf5f308bbc748d5bcc17f06b809db82ac6fed0974a66d9b036d243b4e9322994"}
 {"path":"fr/trouver-emploi-fribourg/diagnostiker-mechaniker-m-w-d-liebherr-bulle/","hash":"c17294522bdd7959257cd46dca0f9261781f4c4a55a4e439461dcccd29c1fce4"}
@@ -7505,7 +7497,7 @@
 {"path":"fr/trouver-emploi-fribourg/ein-e-leiter-in-bereich-unterstutzung-zu-hause-mitglied-der-geschaftsleitung-croix-rouge","hash":"118b02051db363551334e956c7996a94298b4702fdbdfa161605b978469fc14c"}
 {"path":"fr/trouver-emploi-fribourg/ein-e-leiter-in-bereich-unterstutzung-zu-hause-mitglied-der-geschaftsleitung-croix-rouge-fribourgeoise-fribourg","hash":"cf391ef7edac8da233daa8a40048ae9be7a3b2297a71c0da464af5d738402dbf"}
 {"path":"fr/trouver-emploi-fribourg/ein-oder-zwei-early-childhood-socio-educational-assistants-sea-beim-integration-service-20-90-m-w-d-5-monats-cdd-caritas","hash":"56489bfcef0c0027ffb9c2c5087a4de8c57358aa62ed379dcedeaddbb6619be5"}
-{"path":"fr/trouver-emploi-fribourg/eine-n-praktikantin-ten-im-bereich-finanzanalyse-fur-eine-befristete-dauer-von-6-monaten","hash":"71d3c11183657891ef4942cd6bbac17099188425c5cbf797c59def9ee2c3dc73"}
+{"path":"fr/trouver-emploi-fribourg/eine-n-praktikantin-ten-im-bereich-finanzanalyse-fur-eine-befristete-dauer-von-6-monaten","hash":"18506c119d689c0ee503ab6ce80c4a760fca339aef252abdf53bbca707b7d344"}
 {"path":"fr/trouver-emploi-fribourg/eine-n-praktikantin-ten-im-bereich-finanzanalyse-per-eine-befristete-dauer-von-6-monaten-60-100-etat-de-fribourg","hash":"9eaa72445ff4d6a21873ef49e534312f346b30b878d546a73ba602eed7186b7b"}
 {"path":"fr/trouver-emploi-fribourg/eingliederungsberater-in-business-partner-etat-de-fribourg-ch","hash":"72795a47fdc997afde9b088c72d6927e2a901f344502d9b4976632caf34a391a"}
 {"path":"fr/trouver-emploi-fribourg/einheitsleiter-netzbau-direktion-stromverteilung-m-w-80-100-groupe-e-matran-sab","hash":"56d3c47afcad0910be3fe69be8494ccfcd34bf825adf6381aec71dc6b1dbf5ce"}
@@ -7785,9 +7777,7 @@
 {"path":"fr/trouver-emploi-fribourg/elevator-mounting-m-f-d-80-100-schindler-fribourg-ff380855","hash":"2d825a30b8c3bfefdac54cdf0d3a43519c4b3bef1c343fab6b1d3e6b2cd16165"}
 {"path":"fr/trouver-emploi-fribourg/emf-statique-cartier-manufacture-villars-sur-glane/","hash":"66cd5890bf2ca926a6d42032fc4a90c7308f4dc4ee2c3daca47b1ad407275e08"}
 {"path":"fr/trouver-emploi-fribourg/emploi-temps-partiel","hash":"e6ebc643946df2dd97fbda48dfbdacfea6b6b1c55dc5aad90d77c98c927b8bbf"}
-{"path":"fr/trouver-emploi-fribourg/employ-u00e9-en-intendance-h-f-x-60-caritas-schweiz-matran-fr","hash":"4077a52b8a89ae886d976e94ad1be7b8f6ba6139cf97d024b95dc45640856a17"}
-{"path":"fr/trouver-emploi-fribourg/employ-u00e9-en-intendance-h-f-x-60-caritas-schweiz-matran-fr-3552bdbe","hash":"075617f57c0b6e65fc7648f58fae6281d807c49c10d08372be8543f0f8e6ccc8"}
-{"path":"fr/trouver-emploi-fribourg/employ-u00e9-en-intendance-h-f-x-60-caritas-schweiz-matran-fr-3c5425d9","hash":"3864175d73cec4b17d81e832a5aed89642019616c4fca697c35bbdac7b851d5f"}
+{"path":"fr/trouver-emploi-fribourg/employ-u00e9-en-intendance-h-f-x-60-caritas-schweiz-matran-fr","hash":"34dc5a256fbb09a685498e2893523971a740a9367f08340105ef76c36ac3b977"}
 {"path":"fr/trouver-emploi-fribourg/employ-u00e9-en-intendance-h-f-x-60-caritas-schweiz-matran-fr-494af654","hash":"832bd8eb1b5b352f8d3b77ca158111495182bea4167c3eb6d79fd4ad72044fad"}
 {"path":"fr/trouver-emploi-fribourg/employ-u00e9-en-intendance-h-f-x-60-caritas-schweiz-matran-fr-5e28ed55","hash":"a132859c274198e4995c7792756c4b052dec1b065d63b5a4a90b4acf00fda4d8"}
 {"path":"fr/trouver-emploi-fribourg/employ-u00e9-en-intendance-h-f-x-60-caritas-schweiz-matran-fr-c8f65534","hash":"c917f66db294777050117a96721a24c6cbf5f59f58462fddcf314c1653d4cfb7"}
@@ -8329,7 +8319,7 @@
 {"path":"fr/trouver-emploi-fribourg/erfahrener-tiler-pemsa-fribourg","hash":"c4c93fdab6583b42ad35eeab322d662946f2a5d5432e139e3b08b744a2f840ff"}
 {"path":"fr/trouver-emploi-fribourg/erfahrener-zimmermann-pemsa-fribourg","hash":"b9ef28fa72efe438619eb29aef1373dc03bc4d5cc21ab4d0c743543ad5da6319"}
 {"path":"fr/trouver-emploi-fribourg/ergoterapista-educatore-specializzato-o-assistente-sociale-intimidatorio-assistente-sociale-etat-de-fribourg-givisiez/","hash":"4b9557408faf6b6a422a24e1ae243d77004742bcb7740412d289e653028c0227"}
-{"path":"fr/trouver-emploi-fribourg/ergoterapista-rfsm-givisiez-pedopsy-clinic-rfsm-reseau-fribourgeois-sante-mentale-givisiez/","hash":"83c02f32ade0e4760da39853f8290db64101e93f4797c580a918ec02463b8764"}
+{"path":"fr/trouver-emploi-fribourg/ergoterapista-rfsm-givisiez-pedopsy-clinic-rfsm-reseau-fribourgeois-sante-mentale-givisiez/","hash":"d04d1909064e19260e60f2825c98d469ce9a798c726b15f03f6955bbce85c403"}
 {"path":"fr/trouver-emploi-fribourg/ergotherapeut-in-heil-o-sozialpadagoge-padagogin-pflegefachperson-sozialarbeiter-in-etat-de-fribourg-givisiez/","hash":"3861c9f77ee1f6abcdb9d3b1cc68accf8c889514c6bfca5fa07be3e5e7d209a2"}
 {"path":"fr/trouver-emploi-fribourg/ergotherapeut-in-heil-oder-sozialpadagoge-padagogin-pflegefachperson-sozialarbeiter-in","hash":"ecbfe66d0606076ee3b2c679f30961933189485955bd11dc986ed05cfb2d963f"}
 {"path":"fr/trouver-emploi-fribourg/ergotherapeute-educateur-trice-specialise-e-ou-social-e-infimier-ere-assistant-e-social-e","hash":"bcbe9375fd1c3f9d2d1d3752e50963af872cdd9ff5689b6ac15d35188086a7d4"}
@@ -8473,7 +8463,7 @@
 {"path":"fr/trouver-emploi-fribourg/experienced-accountant-fnpg-marsens-rfsm-reseau-fribourgeois-sante-mentale-marsens-f98966a4/","hash":"f704b4de305bff8eebd872591a8086fa802ab4dfce390d2250a25168a5b890c6"}
 {"path":"fr/trouver-emploi-fribourg/experienced-carpenter-pemsa-fribourg","hash":"add9698f583946161b513379119013dccdfeb2a48e3cca64884d7446be94d294"}
 {"path":"fr/trouver-emploi-fribourg/experienced-tiler-pemsa-fribourg","hash":"93ea7d2e426d2a78a0c3ac9cae4c6ba602fdce4362644fc73a7b9fc345d15923"}
-{"path":"fr/trouver-emploi-fribourg/expert-all-kinds-in-foresight-and-wealth-full-or-part-time-helvetia-versicherungen-givisiez/","hash":"9bf34164fc8abb51e6c98ed0ef614965fdafdd930cf19454e3a698f838b3254f"}
+{"path":"fr/trouver-emploi-fribourg/expert-all-kinds-in-foresight-and-wealth-full-or-part-time-helvetia-versicherungen-givisiez/","hash":"04b49689e812f02fc0efccc492274121abf5fe9973e43592f1793ab4c3e4459d"}
 {"path":"fr/trouver-emploi-fribourg/expert-compactor-roller-operator-compactor-roller-driver-pemsa-fribourg","hash":"b983f4a7706d290da6aff1e702fda1e28fd84b8e2f973af0dd7539c42cfbd481"}
 {"path":"fr/trouver-emploi-fribourg/expert-e-en-estimation-immobiliere-service-de-la-taxe-sur-la-plus-value-etat-de-fribourg-fribourg/","hash":"f269160c1ea442c736e5293a33a116ca38c4f76c2763c21650d1b9d9b821ab96"}
 {"path":"fr/trouver-emploi-fribourg/expert-e-prevoyance-css-versicherung-fribourg/","hash":"88171f96fe6d1c8390d948b28f84cc56178e56b1c8f7aa0f1e75d836e7ee28b0"}
@@ -9679,7 +9669,7 @@
 {"path":"fr/trouver-emploi-fribourg/global-responsable-coffee-nestle-romont-f6cdef3c","hash":"5a2c976026b6aba726477538e5d565113783084fc18a7995c99515f45ce3d6f0"}
 {"path":"fr/trouver-emploi-fribourg/globaler-gmp-compliance-experte-roche-mississauga","hash":"3bb9c1f8cea96ec6b47201c6c29836316dd350ae64e8bb1dd92f66ddefab96fd"}
 {"path":"fr/trouver-emploi-fribourg/governante-versatile-f-m-x-liebherr-bulle","hash":"981ac10aed8317ea559b86c96be7e8ba91d7a5d3612143f44a27e5834b7ca93d"}
-{"path":"fr/trouver-emploi-fribourg/graduated-nurse-80-100-for-a-2-month-cdd-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-fribourg","hash":"f057d67695f7159ec91df965892e4916c47d4e744c1f51353dd949ef1b089bc5"}
+{"path":"fr/trouver-emploi-fribourg/graduated-nurse-80-100-for-a-2-month-cdd-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-fribourg","hash":"bf07a07bba5f297fef62b42806fa90f47810cd0fb0ac140a4d6ad1b1d0513470"}
 {"path":"fr/trouver-emploi-fribourg/graduated-nurse-80-100-for-a-2-month-cdd-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-fribourg-365a1c9d","hash":"5b46f640358e4f69f623e83aabb5f3c12500dcf21f665f96dd8c514221395713"}
 {"path":"fr/trouver-emploi-fribourg/graduated-nurse-80-100-for-a-2-month-cdd-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-fribourg-c6c86296","hash":"8043e493657ff7f4635f85973704a6ae798a4161502110251f60865e6848eb7e"}
 {"path":"fr/trouver-emploi-fribourg/graduated-nurse-80-100-for-a-2-month-cdd-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-fribourg-f36c1971","hash":"b6eeb0c4a9e3b409dae890be297dffc47b156963323ea7bd30a55acb69efe7b0"}
@@ -10073,7 +10063,6 @@
 {"path":"fr/trouver-emploi-fribourg/head-of-clinic-or-deputy-head-of-clinic-at-riaz-emergency-room-60-100-hopital-fribourgeois-hfr-hfr-riaz","hash":"cec872554cfc449958ff99a60acabb06668c951110094035e8b11dab01b4bcae"}
 {"path":"fr/trouver-emploi-fribourg/head-of-clinical-assistant-cdi-from-12-to-18-months-100-hopital-fribourgeois-hfr-fribourg-09e021cc","hash":"1df3a7fae1312fa5e4c34db1ec2889439436fa3d1cbc0d7d62a114bedd7de1fe"}
 {"path":"fr/trouver-emploi-fribourg/head-of-clinical-assistant-cdi-from-12-to-18-months-100-hopital-fribourgeois-hfr-fribourg-4c7d1f2a","hash":"05d888d272eed5faa900bb25153e2e2bc41cffa27bbb2eab528bccaeaf674ce9"}
-{"path":"fr/trouver-emploi-fribourg/head-of-clinical-assistant-cdi-from-12-to-18-months-100-hopital-fribourgeois-hfr-fribourg/","hash":"551fd4507ea0c1054e5fc8628982ae717dd418fbdc587cdab3670e707c60ea33"}
 {"path":"fr/trouver-emploi-fribourg/head-of-construction-pemsa-fribourg","hash":"1bf5edb14906f0e6ce7c9791ca9e0a3e73f2f428b8e84e5cb0b19dbdb6586ac5"}
 {"path":"fr/trouver-emploi-fribourg/head-of-cyber-security-consulting-m-w-d-liebherr-bulle/","hash":"170523e573b4ad20debd97aae91c8b091113f4972dd35fe3eff25d8bff83dcc1"}
 {"path":"fr/trouver-emploi-fribourg/head-of-department-finance-lindenhofgruppe-bern","hash":"9c5c5533ec0c8573de789ffd879c8cd3e26adbf814806697c20ce6d3363fb1fb"}
@@ -10422,8 +10411,7 @@
 {"path":"fr/trouver-emploi-fribourg/infermiera-60-hopital-fribourgeois-hfr-hfr-riaz-ec40927a","hash":"9d90fe2e34239044598c810e57d0c529926626a9ec941cce89ddd32c0ab8ea0d"}
 {"path":"fr/trouver-emploi-fribourg/infermiera-60-hopital-fribourgeois-hfr-riaz","hash":"c408ea22f440bdf1482504ffa16e5eaac1b59fc29b9d911363fed6a570f74310"}
 {"path":"fr/trouver-emploi-fribourg/infermiera-80-100-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-hfr-riaz","hash":"b902264805441184083b72c66f7a07a15922d133ec24e34b1ad8b6dc70e6b422"}
-{"path":"fr/trouver-emploi-fribourg/infermiera-80-90-pflegefachmann-pflegefachfrau-80-90-hopital-fribourgeois-hfr-fribourg","hash":"7ed49351369e477c9954a73a4e23e8716ea4f4ba7e3f60c7d0ea052ec790dbdb"}
-{"path":"fr/trouver-emploi-fribourg/infermiera-80-90-pflegefachmann-pflegefachfrau-80-90-hopital-fribourgeois-hfr-fribourg-3f928bb3","hash":"0d93ce9f05fe9b46bbe1023b48522cab0af0d4103cdf0a8fa952b357a4ea551e"}
+{"path":"fr/trouver-emploi-fribourg/infermiera-80-90-pflegefachmann-pflegefachfrau-80-90-hopital-fribourgeois-hfr-fribourg","hash":"ffcbba7d0d7c744d9d0e509a31d93ad4edcd1d04d426fcd36f6101f323d06a1d"}
 {"path":"fr/trouver-emploi-fribourg/infermiera-80-90-pflegefachmann-pflegefachfrau-80-90-hopital-fribourgeois-hfr-fribourg-4a88e0ed","hash":"ea1a10abdc63f48af7db5968d4fba144eb5232d6a56261d73f25058f1aa8f253"}
 {"path":"fr/trouver-emploi-fribourg/infermiera-80-90-pflegefachmann-pflegefachfrau-80-90-hopital-fribourgeois-hfr-fribourg-db2b15a3","hash":"98f6b5e31ea3ca616a73ba8603006a32e0de204816de239d8fec3f4e8e4c1c87"}
 {"path":"fr/trouver-emploi-fribourg/infermiera-80-90-pflegefachmann-pflegefachfrau-80-90-hopital-fribourgeois-hfr-fribourg-fc2c57b1","hash":"acddba31a607da8f0d73769a11dab6fc98336eb134e3b6bff22ed4325b8a44ba"}
@@ -10437,8 +10425,7 @@
 {"path":"fr/trouver-emploi-fribourg/infermiera-fh-hf-fnpg-tk-villars-sur-glane-etat-de-fribourg-villars-sur-glane","hash":"c2ff3cef195f0eb8ae31559c395331627ce2c4327544d5b031edbf16ff2c39f3"}
 {"path":"fr/trouver-emploi-fribourg/infermiera-fnpg-villars-sur-glane-stazione-saturn-etat-de-fribourg-villars-sur-glane","hash":"18b2003db262187bfc084c8d716fd6315ae44f7a58726aa831b5eb6cee09618b"}
 {"path":"fr/trouver-emploi-fribourg/infermiera-head-care-unit-icus-90-100-stationsleiter-in-90-100-hopital-fribourgeois-hfr-fribourg","hash":"9ab5ce28c944dba34d14d51023a465cca59e6151d4799fd1e5ea7615701d5172"}
-{"path":"fr/trouver-emploi-fribourg/infermiera-hes-es-rfsm-villars-sur-glane-clinica-diurna-di-lingua-tedesca-etat-de-fribourg-villars-sur-glane","hash":"c2724bf93ca4b938ecd6c6aae18d03fd43320f0bc96626f99949f56a8ce9c5a5"}
-{"path":"fr/trouver-emploi-fribourg/infermiera-hes-es-rfsm-villars-sur-glane-clinica-diurna-di-lingua-tedesca-etat-de-fribourg-villars-sur-glane-2dc01b78","hash":"1cdc4545da53d56baf106a53219d4c4bdaf8a1a2014d3a6e40e9ead677c623ac"}
+{"path":"fr/trouver-emploi-fribourg/infermiera-hes-es-rfsm-villars-sur-glane-clinica-diurna-di-lingua-tedesca-etat-de-fribourg-villars-sur-glane","hash":"8b16d58bcfbd8a51689e1516c806ee24adb028b3804227c7434b6a7228595f82"}
 {"path":"fr/trouver-emploi-fribourg/infermiera-hes-es-rfsm-villars-sur-glane-clinica-diurna-di-lingua-tedesca-etat-de-fribourg-villars-sur-glane-5629feda","hash":"e32d6ed0de81630a358e5e4d04da26a593dafd674e1a37a977ff260c22c2622a"}
 {"path":"fr/trouver-emploi-fribourg/infermiera-hes-es-rfsm-villars-sur-glane-clinica-diurna-di-lingua-tedesca-etat-de-fribourg-villars-sur-glane-61931463","hash":"7366dfeaec32315fd1d54509233a68b8683abab970a26ab9369fb28eb197f7e3"}
 {"path":"fr/trouver-emploi-fribourg/infermiera-hes-es-rfsm-villars-sur-glane-clinica-diurna-di-lingua-tedesca-etat-de-fribourg-villars-sur-glane-76143f3d","hash":"ef7173941a596599317fb62a8fe1bb558f17f859a23565a5eb8b0c35b65849a8"}
@@ -10466,7 +10453,7 @@
 {"path":"fr/trouver-emploi-fribourg/infermiere-laureata-80-100-per-un-2-mese-cdd-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-ca085045","hash":"b64552b725261eda56cfd5489e34968e6a24b01b5a8f66b1dd3c7de10f64cdac"}
 {"path":"fr/trouver-emploi-fribourg/infermiere-laureata-80-100-per-un-2-mese-cdd-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-d63b680a","hash":"4359c888835207e985c81a21491d659393a8a61468935784ca72d9ec12bfd590"}
 {"path":"fr/trouver-emploi-fribourg/infermiere-laureata-80-100-per-un-2-mese-cdd-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-f796bec0","hash":"5f50e120c0e57f9ab2c1de2fba256d59a77143813cc706d85b53668eebd30040"}
-{"path":"fr/trouver-emploi-fribourg/infermiere-laureata-80-100-per-un-2-mese-cdd-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-fribourg","hash":"991ff36e83b12efc0633cf6368ef81ad7609ace80ff73aef4a348e271558ac79"}
+{"path":"fr/trouver-emploi-fribourg/infermiere-laureata-80-100-per-un-2-mese-cdd-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-fribourg","hash":"f6dca3297029ddbb00c3b559694945c9ff93a6f407bde84d56b9e08296d9d4f0"}
 {"path":"fr/trouver-emploi-fribourg/infermiere-o-assistente-socio-educativo-esa-croix-rouge-fribourgeoise-fribourg/","hash":"662dbc5b7c537f3471b3b806a0bb484b01b1ee4dcaabf70ed4e116b7a9063c76"}
 {"path":"fr/trouver-emploi-fribourg/infermiere-urgenze-adulti-hirslanden-klinik-geneve","hash":"7447f16843b384081362647cf9a64bed881ee5f3439c519614e429bf9f3433c6"}
 {"path":"fr/trouver-emploi-fribourg/infermieristica-professionale-etat-de-fribourg-mont-vully","hash":"607be4a3c38ddcef18a86e2f48b15db93d383819bfd0489cd0ee106052277df0"}
@@ -10483,9 +10470,9 @@
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-60-pflegefachfrau-pflegefachmann-60-hfr-hopital-fribourgeois-hfr-riaz","hash":"572daa449256267b9e4caa5a921c3249c0739903fd784850444be9bf8d194891"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-60-pflegefachfrau-pflegefachmann-60-hopital-fribourgeois-hfr-riaz","hash":"357054614569dc7296f8ae8bcc5f85dad78f2160e4e5498ec93f67b10a879af7"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-80-100-pflegefachmann-pflegefachfrau-80-100-hfr-hopital-fribourgeois-hfr","hash":"00ec6055980fbac34fcdb10470105e6018b2dd7bdda3d303de1d337cf9fb5d0f"}
-{"path":"fr/trouver-emploi-fribourg/infirmier-ere-80-90-pflegefachmann-pflegefachfrau-80-90-hfr-hopital-fribourgeois-fribourg","hash":"3b16bea8eefb313e2fdc538c80db1bd00e55929190e10662cb10a4c5f85a0b2e"}
+{"path":"fr/trouver-emploi-fribourg/infirmier-ere-80-90-pflegefachmann-pflegefachfrau-80-90-hfr-hopital-fribourgeois-fribourg","hash":"9a8bea15121ee62b2bf5a1a8ab3ce7388af9ad5388fa00d8e211676ff6f2ae9b"}
+{"path":"fr/trouver-emploi-fribourg/infirmier-ere-80-90-pflegefachmann-pflegefachfrau-80-90-hfr-hopital-fribourgeois-fribourg-260d11b3","hash":"989f1b19dd471917e09d84c5e9991c64ac9ca26206950176429263b85215db10"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-80-90-pflegefachmann-pflegefachfrau-80-90-hfr-hopital-fribourgeois-fribourg-52b22a33","hash":"872d470711f149edab92882ced4b1166e6d2c735467c57fa193cb42d734b1b07"}
-{"path":"fr/trouver-emploi-fribourg/infirmier-ere-80-90-pflegefachmann-pflegefachfrau-80-90-hfr-hopital-fribourgeois-fribourg-dd8d4201","hash":"3adc7ce132ffa8698c71e250f511a07813b3f222550173311dcc0bce354ba0c2"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-80-90-pflegefachmann-pflegefachfrau-80-90-hfr-hopital-fribourgeois-fribourg-fac850a9","hash":"ac030c532268082030a652c669576b835958f23a5173e24fa9a1a7469f7b8c0b"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-cardio-technicien-ne-en-salle-de-catheterisme-a-80-hirslanden-geneve","hash":"2369f2272f3449a9193e4851d6d0b48b1be892d03974893418f176fcc049902d"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-cardio-technicien-ne-en-salle-de-catheterisme-a-80-pas-de-nuit-ni-weekend","hash":"71bc2c5feaff2d60edb3b1eda6de3cccd802c67a18a45fb3449c40cf8420557b"}
@@ -10499,7 +10486,7 @@
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-clinicien-ne-80-100-pflegefachfrau-mann-hofa-i-80-100-hfr-hopital-1b66b88f","hash":"9841bcd1c6ca370b62c283cdaa1b06dc82a3d0aaa25a196c02bf796aa568e882"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-clinicien-ne-80-100-pflegefachfrau-mann-hofa-i-80-100-hfr-hopital-c04cd767","hash":"11783cf455e00b2b28f4ba1c961e075194cdc4b7041fc43341d0aed1672156d0"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-clinicien-ne-80-100-pflegefachfrau-mann-hofa-i-80-100-hfr-hopital-ec0f658d","hash":"6fd7cbed17c47214e0db813765987000458f261127c9de5a827b6ea60c0bc614"}
-{"path":"fr/trouver-emploi-fribourg/infirmier-ere-clinicien-ne-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg","hash":"37c138b2ad8685f5213333f78518cb9ae4edbe441a314111bc4723a1daf4efd4"}
+{"path":"fr/trouver-emploi-fribourg/infirmier-ere-clinicien-ne-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg","hash":"7ed27b1ea896ce43be53b866ccb8504902466eef08fd61343d59537be913beb9"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-clinicien-ne-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg-231fa398","hash":"656a862a5f482f7fad886e69610edd1abfdf7da8f3f7cf99b1d1e26052dfab8b"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-clinicien-ne-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg-47861c7d","hash":"697c62093d1f979a604e0117af7be3e555cb5440261fee05e6c404fdc443debb"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-clinicien-ne-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg-82319d77","hash":"934124e858c70ad2b802408261a57663617fd8ae0e51ff7dd53266af7726fa5a"}
@@ -10523,7 +10510,6 @@
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-hes-es-rfsm-villars-sur-glane-clinique-de-jour-germanophone-etat-de-fribourg-1af95859","hash":"6620a2b5640411c15acc98ca65b6ed83d14603bced66327319172eb354fba3ec"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-hes-es-rfsm-villars-sur-glane-clinique-de-jour-germanophone-etat-de-fribourg-b7966ab3","hash":"1c5b58f77496c8d7c63c0062cb6b0e5eef07e3a285f292cef22f94384d1ab8a7"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-hes-es-rfsm-villars-sur-glane-clinique-de-jour-germanophone-rfsm-fribourg","hash":"5355087842e82b519b51e3417ff7afcf205eb65fb50fa7cf3f100a7fd5c43b63"}
-{"path":"fr/trouver-emploi-fribourg/infirmier-ere-hes-es-rfsm-villars-sur-glane-clinique-de-jour-germanophone-rfsm-fribourg-1c0ebf13","hash":"476fd2295ea702d3194b04efab00d83f9affe2a6f13ef2c9a62f7d60e1797aec"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-hes-es-rfsm-villars-sur-glane-clinique-de-jour-germanophone-rfsm-fribourg-73493371","hash":"98f3dd29d1f2deafde47ae33149fd59984dc3fcbda59b1e41b6b362f8b6c9679"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-hes-es-rfsm-villars-sur-glane-clinique-de-jour-germanophone-rfsm-fribourg-ed28118c","hash":"39397eaaf04023f366a48ca21fb10e38da240b6e800e0dc14dc430dccd0989bb"}
 {"path":"fr/trouver-emploi-fribourg/infirmier-ere-hes-es-rfsm-villars-sur-glane-clinique-de-jour-germanophone-rfsm-fribourg-feeae73f","hash":"7469100c32d746b13927829753237b845b4d6588d3b2455161b882e1c8315e37"}
@@ -10712,7 +10698,6 @@
 {"path":"fr/trouver-emploi-fribourg/ingegnere-di-progetto-idroelettrico-ingegneria-civile-80-100-groupe-e-granges-paccot-plexus","hash":"abf037fd4087cf45d54cb93fa791bd932251b3c83407f4724cdbdced316a66da"}
 {"path":"fr/trouver-emploi-fribourg/ingegnere-di-progetto-idroelettrico-ingegneria-civile-80-100-groupe-e-granges-paccot-plexus-095271cc","hash":"b258ddffbea08501291143ce578dfcd3db2bc22161db62e6d7ff956ae636833d"}
 {"path":"fr/trouver-emploi-fribourg/ingegnere-di-progetto-idroelettrico-ingegneria-civile-80-100-groupe-e-granges-paccot-plexus-2f621a68","hash":"ceb64fed9043f44a5fa3c08bb9ddf6c8a40d57b8b1b1c77fd2961b9d2bc4881a"}
-{"path":"fr/trouver-emploi-fribourg/ingegnere-di-progetto-idroelettrico-ingegneria-civile-80-100-groupe-e-granges-paccot-plexus-8f26a41b","hash":"52592961dbea2b7e3a2eb5b8cea3d16094fe58ca4cce430caeabf57146eebe70"}
 {"path":"fr/trouver-emploi-fribourg/ingegnere-di-progetto-idroelettrico-ingegneria-civile-80-100-groupe-e-granges-paccot-plexus-e8785233","hash":"664813841fcb78014fe26ee1f41c4c205cd5540572d56429ac11903588ed80d2"}
 {"path":"fr/trouver-emploi-fribourg/ingegnere-di-qualita-del-cliente-m-f-x-e-qualita-del-campo-liebherr-bulle","hash":"61726ac1350b9f34db7fb984b58ace93bee77ec7a75e09842dedb5f4ed4ad57e"}
 {"path":"fr/trouver-emploi-fribourg/ingegnere-di-software-cartier-villars-sur-glane/","hash":"8e5f9863113fba06c74d2fa3f41ae78cabd33e7e7eb32386b91d55b54d09be8e"}
@@ -10804,7 +10789,6 @@
 {"path":"fr/trouver-emploi-fribourg/ingenieure-ou-ingenieur-de-projets-en-ouvrages-hydroelectriques-genie-civil-80-100-groupe-11821ab9","hash":"23dc17cff2df5baee70c3a7ffd7cf4254325fa50d4f09b94ff775aeca44c5f12"}
 {"path":"fr/trouver-emploi-fribourg/ingenieure-ou-ingenieur-de-projets-en-ouvrages-hydroelectriques-genie-civil-80-100-groupe-50d94952","hash":"b4d2cff6515f13e9b3d91a35dd843dc2b089100a193287ed2da9bb7586db4139"}
 {"path":"fr/trouver-emploi-fribourg/ingenieure-ou-ingenieur-de-projets-en-ouvrages-hydroelectriques-genie-civil-80-100-groupe-6636b673","hash":"f8889d99ac30d28c1ced99984685e6b5dbb71532684be3121fcde3c022002efb"}
-{"path":"fr/trouver-emploi-fribourg/ingenieure-ou-ingenieur-de-projets-en-ouvrages-hydroelectriques-genie-civil-80-100-groupe-fef40249","hash":"fd0e4c01fc036de6cb22970acb6971549e1091be5869903ea4d7a413b2f7e968"}
 {"path":"fr/trouver-emploi-fribourg/ingenieure-ou-ingenieur-metering-80-100-groupe-e-granges-paccot-plexus","hash":"62e33ab7735fc8870a9a14984bcaab5b75ece885852534b462a74456efbd6433"}
 {"path":"fr/trouver-emploi-fribourg/ingenieure-ou-ingenieur-scada-et-telegestion-groupe-e-granges-paccot-plexus","hash":"b047d86f4db7e60077cbefc99ed489c70e896e552ce38e7d9800eb65ea387bf1"}
 {"path":"fr/trouver-emploi-fribourg/ingenieure-ou-ingenieur-smart-metering-data-80-100-groupe-e-granges-paccot-plexus","hash":"d6d23ec083a48e695e20cc1470d9844277d44b5b9c9c15a5d0a40f2a5fd82371"}
@@ -10878,8 +10862,8 @@
 {"path":"fr/trouver-emploi-fribourg/installateurs-de-voies-electriques-structures-metalliques-pemsa-fribourg/","hash":"e4c186136bc41ba3270ebdddd814c907a177dccb967e3582dde6038ad9874e80"}
 {"path":"fr/trouver-emploi-fribourg/installateurs-electriciens-cfc-ou-electriciens-de-montage-cfc-etavis-fribourg","hash":"fc8f5eb60523e77c125f4882509ea84855c8aa921b726236191ec74c37a8b9ac"}
 {"path":"fr/trouver-emploi-fribourg/installation-d-installations-sanitaires-afc-pemsa-fribourg/","hash":"103ab8e4592ff7fd8bb381f5d4207d2a20bc6448d040425122e235ac23fdf414"}
-{"path":"fr/trouver-emploi-fribourg/installation-de-plomberie-et-de-chauffage-h-f-80-100-groupe-e-guin-dudingen-4e9411/","hash":"5994e4a413e94ed563aff1a81d86ea9707d79c2bd16f35cecbdcfe45f0b0f738"}
-{"path":"fr/trouver-emploi-fribourg/installation-de-plomberie-et-de-chauffage-h-f-80-100-groupe-e-guin-dudingen/","hash":"3076b3fb7758a91c2d49362b23e5e7c0dab1509ace0edf4294e872229464c772"}
+{"path":"fr/trouver-emploi-fribourg/installation-de-plomberie-et-de-chauffage-h-f-80-100-groupe-e-guin-dudingen-4e9411/","hash":"847b0e2350a6b046bd349f50f1b8d3e75731224c01d9f425d889d471f1078282"}
+{"path":"fr/trouver-emploi-fribourg/installation-de-plomberie-et-de-chauffage-h-f-80-100-groupe-e-guin-dudingen/","hash":"aa9a7fa88fcd04fab26c6e10ed882aca15f1ffc67c1c6795bdfb34b2602acfcd"}
 {"path":"fr/trouver-emploi-fribourg/installation-de-tuyauterie-soudeur-dans-l-industrie-du-chauffage-fr-pemsa-bulle/","hash":"d862207a8542dde68c7b19430a034dd9238e34b1c896d40e51232aa70ffdd1e1"}
 {"path":"fr/trouver-emploi-fribourg/installation-de-tuyaux-et-de-soudeurs-dans-l-industrie-du-chauffage-fr-pemsa-bulle/","hash":"c5457e129ef82f898726009f812e85fbc4868b551f0a76b32bbfc5f7950bfa94"}
 {"path":"fr/trouver-emploi-fribourg/installation-des-systemes-de-ventilation-fr-pemsa-bulle/","hash":"aab4d596fd97c2c0d83f835ad730c6d7e53de7485afe9f83ce8e204ca55a2f92"}
@@ -10912,7 +10896,7 @@
 {"path":"fr/trouver-emploi-fribourg/installatore-di-impianti-sanitari-cfc-pemsa-fribourg","hash":"4ef3439ac5be38c2880701a635e3310ddc116782c3380bf8a774261475bc2e73"}
 {"path":"fr/trouver-emploi-fribourg/installatore-di-impianti-sanitari-e-di-riscaldamento-m-f-80-100-groupe-e-guin-dudingen","hash":"618a57b21f262b71f77d4725f1c96b58e9a7cea0ab47377987907e0bcddcc521"}
 {"path":"fr/trouver-emploi-fribourg/installatore-di-riscaldamento-con-cfc-esperienza-di-saldatura-necessaria-bkw-marly/","hash":"b244b5b5cbc0d825ee199937251659326299ccffc5b2eaceedee146277b3d6ad"}
-{"path":"fr/trouver-emploi-fribourg/installatore-di-servizi-igienici-e-di-riscaldamento-m-f-80-100-groupe-e-guin-dudingen/","hash":"7083b62f3529fe06035c6f0c1551c6d56f6490468bef2626d9f693e0b7aa7b5c"}
+{"path":"fr/trouver-emploi-fribourg/installatore-di-servizi-igienici-e-di-riscaldamento-m-f-80-100-groupe-e-guin-dudingen/","hash":"35d1920bd3e211715287730cc90a1a46fd9544b74d37bf34d286cb2fca7e2aec"}
 {"path":"fr/trouver-emploi-fribourg/installatore-di-servizio-in-elettrico-bkw-tafers/","hash":"b5f23a949353efac3ed2304bf0f67cfd8779b45868adc9432505f317e8f2533f"}
 {"path":"fr/trouver-emploi-fribourg/installatore-di-servizio-in-elettrico-tutti-bkw-kerzers-fac13ee0","hash":"345c81ea0866fc052494b0d61f25d997a409f815fb5cf34d75fcc014e6e1e2ee"}
 {"path":"fr/trouver-emploi-fribourg/installatore-di-sistemi-di-protezione-dai-fulmini-m-f-pemsa-fribourg/","hash":"fe2678a4cffff47838bdf8c925d516bc65305d06d4fcdae48a4cd0f8b63306ef"}
@@ -10937,10 +10921,10 @@
 {"path":"fr/trouver-emploi-fribourg/installatore-sanitario-con-cfc-tutti-bkw-bulle-ba4ef02f","hash":"27c4b67c17e25752dac105ab4be518e704850c60f2d58b3f69f0a4868b3965e2"}
 {"path":"fr/trouver-emploi-fribourg/installatore-sanitario-con-cfc-tutti-bkw-bulle/","hash":"7cd12fb6df0816d223d29228bcfce632e54c888402aea11edc64c579bed61aad"}
 {"path":"fr/trouver-emploi-fribourg/installatore-sanitario-e-di-riscaldamento-m-f-80-100-groupe-e-dudingen","hash":"e564c21e9500db74986f4f7093333dbfc4dc2ea4acfbabfc3dd9856bc68e3859"}
-{"path":"fr/trouver-emploi-fribourg/installatore-sanitario-e-di-riscaldamento-m-f-80-100-groupe-e-guin-dudingen-133c0b/","hash":"178c6b22113ee44eefa41bf9abd01251e2d98920be840c8af3bf0e6da9aad896"}
-{"path":"fr/trouver-emploi-fribourg/installatore-sanitario-e-di-riscaldamento-m-f-80-100-groupe-e-guin-dudingen/","hash":"833c8424e607fe699469b457cd9c776f690a64d8e64edcd9245c4605461f36c2"}
+{"path":"fr/trouver-emploi-fribourg/installatore-sanitario-e-di-riscaldamento-m-f-80-100-groupe-e-guin-dudingen-133c0b/","hash":"d9c865709bd9d4cdd67e3be8730078e463b4ce0894adb203a7ac8a329b0eeff0"}
+{"path":"fr/trouver-emploi-fribourg/installatore-sanitario-e-di-riscaldamento-m-f-80-100-groupe-e-guin-dudingen/","hash":"abbc6ce599086b7920eb2b7dc90da30558781aa4d38880e2113b2c4dedee55c7"}
 {"path":"fr/trouver-emploi-fribourg/installatore-trice-di-impianti-di-riscaldamento-pemsa-fribourg/","hash":"393e20987b87f4650468c5bd9f4938a628b5ec4a53948bdce6cd99fc84277c8e"}
-{"path":"fr/trouver-emploi-fribourg/installatore-trice-di-impianti-sanitari-e-di-riscaldamento-m-f-80-100-groupe-e-guin-dudingen/","hash":"a43fa9287d8e5a14a22f247384c324a9006cd85c2404d1d51866423ada434093"}
+{"path":"fr/trouver-emploi-fribourg/installatore-trice-di-impianti-sanitari-e-di-riscaldamento-m-f-80-100-groupe-e-guin-dudingen/","hash":"5a76b043e1cacfe76cca11fb344875b7419826b9dcdfd91d15cb1236fa4177d2"}
 {"path":"fr/trouver-emploi-fribourg/installatore-trice-elettrico-a-alle-bkw-biberist-bb9b2e62","hash":"f13ed27be5ce64fa61fca22061e56f5c1b483f781a41f8590285c9be230bf448"}
 {"path":"fr/trouver-emploi-fribourg/installatore-trice-elettrico-a-in-alle-bkw-langenthal-cc37fa69","hash":"06914d9dd6c6cda1f489b546afda84757050d9202574d8e1eec6d6f881a8f19e"}
 {"path":"fr/trouver-emploi-fribourg/installatore-trice-elettrico-a-in-alle-bkw-tafers-ddca45d9","hash":"c393f5ce936fbbdea8518ee962f85700ec09a4f24e4ed94eaf04a9443901599c"}
@@ -11198,7 +11182,7 @@
 {"path":"fr/trouver-emploi-fribourg/klinikleiter-oder-assoziierter-arzt-80-100-oberarzt-oberarztin-oder-spitalfacharzt-spitalfacharztin-80-100-hopital","hash":"95ef94a8d66f329c984c212705f0e745ee207b266d9aea00318ed3e12c6a2320"}
 {"path":"fr/trouver-emploi-fribourg/klinikleiter-oder-stellvertretender-klinikleiter-oberarztin-oberarzt-oder-stellvertretene-n-oberarztin-oberarzt-hopital","hash":"84167d0428b3e7d3253fed5ea0f7c5a97ddea694d16eb3e0ff238fefb8870e3b"}
 {"path":"fr/trouver-emploi-fribourg/klinikleiterin-oder-assistenzklinikleiterin-gynakologie-geburtshilfe-100-oberarzt-oberarztin-oder-stv-oberarzt","hash":"0c7fbdfa5588b80567708b0815630adfcbf47ff700c4790efccf5dddcf9505c9"}
-{"path":"fr/trouver-emploi-fribourg/klinische-krankenschwester-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg","hash":"7e2aaadfae07ea2944310c16677316c40c30e51ac1efff1dd4e92e82449362e7"}
+{"path":"fr/trouver-emploi-fribourg/klinische-krankenschwester-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg","hash":"dd2c7875dca92e864c5a83f5fb8e498a54a8a6411646eb9ea35e09f339f7434a"}
 {"path":"fr/trouver-emploi-fribourg/klinische-krankenschwester-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg-0299bd84","hash":"1e52e93983718c0788c55b00f26bd98655884c8ef28f3878a6217a1c7f01c048"}
 {"path":"fr/trouver-emploi-fribourg/klinische-krankenschwester-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg-920b2f02","hash":"751a4915ea5c124963964e917168e1c57ddec7a663685b5bf7c9b39cfd21197e"}
 {"path":"fr/trouver-emploi-fribourg/klinische-krankenschwester-80-100-pflegefachfrau-mann-hofa-i-80-100-hopital-fribourgeois-hfr-fribourg-c54991ad","hash":"90c7ed275e2e11e8cd9c61b4c8066a4700c9e4920d0c99ce6ca0e033758270b8"}
@@ -11946,7 +11930,7 @@
 {"path":"fr/trouver-emploi-fribourg/lieferkette-intern-richemont-bellevue","hash":"dbaaec7c5c78e787d67082544485d2e24d3c79a25a029470e10c089bdba59b0f"}
 {"path":"fr/trouver-emploi-fribourg/lieferkette-knowledge-management-praktikant-cartier-villars-sur-glane","hash":"a07af4391a1f2d48051f6dd9a4f3dadbb0e81607e5466152b13002220fb424ee"}
 {"path":"fr/trouver-emploi-fribourg/lieferkette-praktikant-richemont-bellevue","hash":"ef5e03fbed91a7a6993a3a4592fa1ccc4a77da6a4bb32a3d7c6b26f474ef25fb"}
-{"path":"fr/trouver-emploi-fribourg/lieferkette-solutions-ingenieur-praktikant-cartier-villars-sur-glane/","hash":"5ca234a1ac2014894e2581ec2056507240dbd31cd8bfccab5ff1b00bee0841ed"}
+{"path":"fr/trouver-emploi-fribourg/lieferkette-solutions-ingenieur-praktikant-cartier-villars-sur-glane/","hash":"4e269438fa517ac4375d9a35d4661abba8a05eeb57060e8ba497d6afa9ba13e8"}
 {"path":"fr/trouver-emploi-fribourg/lieferketten-praktikant-richemont-bellevue","hash":"e445810c8c273441c56b359ae19a0ad271c042acb6a95a7770967e62d8ff8dfa"}
 {"path":"fr/trouver-emploi-fribourg/ligne-de-recharge-volg-wunnewil-flamatt","hash":"6714a2cd863fe605eed9d2fa0d50964c8631aee2907f892549f396ecacb46293"}
 {"path":"fr/trouver-emploi-fribourg/linea-di-ricarica-volg-wunnewil-flamatt","hash":"f1a4e42dbbe19c8137d552cedda52be7d7e3b93edf62d319c76654732ce12a5e"}
@@ -13157,7 +13141,6 @@
 {"path":"fr/trouver-emploi-fribourg/nurse-12-month-fixed-term-contract-60-100-hopital-fribourgeois-hfr-fribourg","hash":"c7fc1a3f7bfc0e062b4f12107cf5387c178a9ea59adabf1157995e1afee31c93"}
 {"path":"fr/trouver-emploi-fribourg/nurse-60-hopital-fribourgeois-hfr-hfr-riaz","hash":"ac10c3006ac60ddd8e56905beb861d9b246524f3bc152e01e34bec523eaf7fe1"}
 {"path":"fr/trouver-emploi-fribourg/nurse-80-100-pflegefachmann-pflegefachfrau-80-100-hopital-fribourgeois-hfr-hfr-riaz","hash":"932d5e0140c2a60bab4cb7edd229de1ada1e372730029d67185836f50abc221f"}
-{"path":"fr/trouver-emploi-fribourg/nurse-80-90-pflegefachmann-pflegefachfrau-80-90-hopital-fribourgeois-hfr-fribourg","hash":"b07e57a4d0c57f660d0d83ae1b80101d64ae2560ea781e06e70ff4624c6a8692"}
 {"path":"fr/trouver-emploi-fribourg/nurse-80-90-pflegefachmann-pflegefachfrau-80-90-hopital-fribourgeois-hfr-fribourg-60294d50","hash":"b6aec01874b6714cb4b53734aa5def5d81ed0a6a4f3dd350af91ba59ddd40ce5"}
 {"path":"fr/trouver-emploi-fribourg/nurse-80-90-pflegefachmann-pflegefachfrau-80-90-hopital-fribourgeois-hfr-fribourg-e811d1cc","hash":"43c7e2db36c3b6683c6415006b97251c309726cabf832584ab6fe58c8718883a"}
 {"path":"fr/trouver-emploi-fribourg/nurse-e-expert-in-anesthesia-care-50-to-100-cdi-hopital-fribourgeois-hfr-fribourg","hash":"f536e396f42d566f2e54bf05b51bcf0fd375f6be7295e175471ca04c2c5da12f"}
@@ -13881,7 +13864,7 @@
 {"path":"fr/trouver-emploi-fribourg/planner-e-supporto-alla-produzione-fresh-food-beverage-group-vuadens/","hash":"c97eef8fc5b5f4509fae15e2575616d61b3ac029731d3893d5a60555ad13640c"}
 {"path":"fr/trouver-emploi-fribourg/planner-or-planner-electrical-panels-building-80-100-groupe-e-matran-mad-4","hash":"afa6c59e033fca41018a12888124faa6c0b46ffc572c874695075bdd68a94a3c"}
 {"path":"fr/trouver-emploi-fribourg/platrier-ok-job-sa-succursale-di-mendrisio-1630-bulle-f84e97a6","hash":"e57bba1b22c12851454b32945c82185e362f0e2a8d113810fba6b7ad93a459cd"}
-{"path":"fr/trouver-emploi-fribourg/plumbing-and-heating-installer-m-f-80-100-groupe-e-guin-dudingen/","hash":"23b4c6153de0cae0f76d149eb71f8a78e28cf9f31c7fe97c76dd420dfccc9e4c"}
+{"path":"fr/trouver-emploi-fribourg/plumbing-and-heating-installer-m-f-80-100-groupe-e-guin-dudingen/","hash":"0af0a3b039a7316d7252fffe096ac7c866ba31f564b7600517c64504b956adf7"}
 {"path":"fr/trouver-emploi-fribourg/plumbing-and-heating-technician-agroscope-posieux","hash":"416e219d68574c6228365593863c4a45e4fe6a4069811e02f52964c3f2ebdaaf"}
 {"path":"fr/trouver-emploi-fribourg/plumbing-installer-assistant-pemsa-marly","hash":"2b6958fc9c573ce80b0296efd4cc6785b975b37f60d5f3fa07f0f15e0bd8bcd5"}
 {"path":"fr/trouver-emploi-fribourg/police-officer-police-officer-with-the-sbb-transport-police-tpo-ffs-officine-ferrovie-federali-fribourg-15584597/","hash":"47d8b2418d700ce0598c527b428ff9d78a9ab3cbe57650b49ffc2bc45af96b66"}
@@ -14811,7 +14794,7 @@
 {"path":"fr/trouver-emploi-fribourg/psychologist-rec-niv-fed-psychotherapist-in-training-rfsm-vsg-psychotherapy-institute-rfsm-reseau-fribourgeois-sante","hash":"aa3ddcec8b0cead0342e9b823af654b6bd49837cfb6e63d2414a8d08639fde0a"}
 {"path":"fr/trouver-emploi-fribourg/psychologist-specialist-in-neuropsychology-fsp-ean-rate-to-be-defined-psychologe-psychologin-mit-spezialisierung-in","hash":"413534d60cd6ea9126e3751e37a9a2885c58b2be13f398352ef92f466eb40fb7"}
 {"path":"fr/trouver-emploi-fribourg/psychologue-a-60-hib-broye-estavayer-le-lac/","hash":"6863016e8e97af8ae954a33f34d2f28e645d162888a17e8ea22d70db8fffe2b2"}
-{"path":"fr/trouver-emploi-fribourg/psychologue-clinicien-ne-a-60-hib-broye-estavayer-le-lac","hash":"cb64dd9472d3313ce5e11b6d8cb6c077b362bca7736651d75d80e81ea493a89c"}
+{"path":"fr/trouver-emploi-fribourg/psychologue-clinicien-ne-a-60-hib-broye-estavayer-le-lac","hash":"fb4a99a9aa9f3b033308f63097d0c91e9b1f7662473151eef7a8d9f3b5fccf00"}
 {"path":"fr/trouver-emploi-fribourg/psychologue-en-stage-fnpg-ambulatorium-etat-de-fribourg-villars-sur-glane","hash":"c8e29d91f056040bb9479ddc655634a9865c3809ddb0899a0a66703307873297"}
 {"path":"fr/trouver-emploi-fribourg/psychologue-psychotherapeute-40-psycholog-in-psychotherapeut-in-40-hfr-hopital","hash":"1d13d9c2521efbb0bfc7b5feafcc588c506cc67bdca70dcb1926d40a312c8d74"}
 {"path":"fr/trouver-emploi-fribourg/psychologue-psychotherapeute-a-20-hib-broye-estavayer-le-lac/","hash":"5b3a17772ef2b566cf30c19572af1a3fe64019ff905691541f1f71d96ac86549"}
@@ -14862,9 +14845,7 @@
 {"path":"fr/trouver-emploi-fribourg/r-2026-48937-responsabile-della-formazione-professionale-e-dello-sviluppo-m-f-d-vision-care-dach-alcon-fribourg/","hash":"ba400f3160fbc68821aa3c97d20e7ec2bb87b00e11f3290d04bc152313e638c5"}
 {"path":"fr/trouver-emploi-fribourg/r-u00e9f-u00e9rent-socio-u00e9ducatif-80-h-f-x-caritas-schweiz-matran-fr-2257ba0a","hash":"b016b18119ba29b58e5fe9aa71950fe3be35b6847ff96a9b3b50caa28bf7b1f9"}
 {"path":"fr/trouver-emploi-fribourg/r-u00e9f-u00e9rent-socio-u00e9ducatif-80-h-f-x-caritas-schweiz-matran-fr-36ef4972","hash":"07f2b9ebf35f4796e500760ddacb71a6fdfb013b0344961ba9ca5e6de83e84b3"}
-{"path":"fr/trouver-emploi-fribourg/r-u00e9f-u00e9rent-socio-u00e9ducatif-80-h-f-x-caritas-schweiz-matran-fr-61f76b97","hash":"7c80738ead2b667baded14052604de19f06795a916f170d9240901b267d18d80"}
 {"path":"fr/trouver-emploi-fribourg/r-u00e9f-u00e9rent-socio-u00e9ducatif-80-h-f-x-caritas-schweiz-matran-fr-74d4f5ec","hash":"6ea558af6b74b54e22b9264776b9a61d418c812b8e1292f0ebfd1ee8736f4fa0"}
-{"path":"fr/trouver-emploi-fribourg/r-u00e9f-u00e9rent-socio-u00e9ducatif-80-h-f-x-caritas-schweiz-matran-fr-87f9238f","hash":"981fe74c6e1e1e29f19a74789ad5a5b07952fd52cae71509a475aa023ae884cb"}
 {"path":"fr/trouver-emploi-fribourg/r-u00e9f-u00e9rent-socio-u00e9ducatif-80-h-f-x-caritas-schweiz-matran-fr-8f10f0f6","hash":"92d6694f5829e8cecbbf3d41450445b8732e80c60e1677d720a88850dea70447"}
 {"path":"fr/trouver-emploi-fribourg/r-u00e9f-u00e9rent-socio-u00e9ducatif-80-h-f-x-caritas-schweiz-matran-fr-aab4ce19","hash":"fe928520f727193fe8d3c90cd1557c495814e3560593250b98fc3c0c582d62a9"}
 {"path":"fr/trouver-emploi-fribourg/r-u00e9f-u00e9rent-socio-u00e9ducatif-80-h-f-x-caritas-schweiz-matran-fr-e3828390","hash":"efffc95e2ba47f24425f5945cc6b9a864204228fdd20930580128daf5e938cce"}
@@ -15296,11 +15277,10 @@
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-0r0iv2","hash":"d67d5d2ce94d8c07a2f8f71ea160d2fe473798844d662bc6d3955c22efaf077c"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-0r0iv2-b1d415ac","hash":"bf055745b2dbaecf381c9b293f9924c0426e653f82cda6a75191ef06810e16ae"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-0r0iv2-c4006422","hash":"6a1fd2ac83b25cc4e41a8c5fe82c428b8d65d51909f75e0173161f9d50fa9f37"}
-{"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-0r0iv2-cfc7e6fd","hash":"cf48cd753af5a9dece97464f3907f352f3e4bd08d9ebb4e516c85595becc98cd"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-0r0iv2-ed6a7f37","hash":"24ee9c50a16652d63d8138ec5ac3cd312fc82a81528296b11df658c06dae0dcc"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-1b19f17d","hash":"237b59763dfef399eee406ce14db5ad2f5723e78a5597cbd94ae50919caf44f2"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-306c5bc5","hash":"510a7e84ec30977b1d778b52585997e4877292e787334bada67ba5f41f8ab29b"}
-{"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-32e8ba1e","hash":"8fc73a4f8bccd4434186a28af5cfb0522a6ffb4cce9430ae8f0c3ca892c503fb"}
+{"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-32e8ba1e","hash":"6ef39f2b72cd411759ea1a9d68b986e15330b53aa6ec4cec22a8d8d6c197b2ec"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-3b141251","hash":"c32159747276f79ccfc99390dbc8c4746a2b1807398d9d01d4bc882e547e7dc6"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-5a3c7b90","hash":"75ee31a49e3df2f4565bbcba34124ddd610369daf444476258d5564aac3e5a81"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-8bd5d199","hash":"e19fae2b09ce3570e1d7c00cfac8cef3c53ec239857d0eefd60c771a096ac24b"}
@@ -15312,7 +15292,6 @@
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-fb6f0b7e","hash":"0053a2d1d0482c73e114dc9919e57fc72cfe79f1a87582914b4bc7615653a190"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-ffb75629","hash":"885831f2a043c9b20b53d770216d79224981a7558935da79cf53993898794833"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-v6jjvq","hash":"6a620353b16a3ed17d06c92143407a5985d8df661c3818b888cafae0e233fab5"}
-{"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-v6jjvq-1a7b1ac5","hash":"731beb9f4228750f6506f9c45c5a48f34f764005c0cc9576085a88fff06a7218"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-v6jjvq-cdd3bd5c","hash":"4d34ad90728383de40493df2a63fe6f0bc0ead462fa21ec5f621921395c0e529"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-settore-finanze-amministrazione-100-m-f-d-caritas-schweiz-zurich-v6jjvq-e8989281","hash":"37bfe5b603c00e03a5a71107d52c10d560a1686681e564e138f6ac3f65e499d3"}
 {"path":"fr/trouver-emploi-fribourg/responsabile-di-team-e-figura-pedagogica-sociale-a-uster-80-100-caritas-schweiz-zur-a906lb","hash":"6e2a7e558aec30bf501a12310111522ccda9a1f5c0bcacabd55a9ae1ae1d0ec0"}
@@ -15460,11 +15439,11 @@
 {"path":"fr/trouver-emploi-fribourg/responsable-de-l-administration-du-bcj-romandie-60a-fribourg-h-f-d-caritas-schweiz","hash":"5b52b002f8680cf705d41319aabce754748cec51d66bcdd4370f5ba627150b28"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-la-communication-etat-de-fribourg-hauterive-fr","hash":"092e0ace5c277e6a808d7204da38852231ae1499020cc407b347c625307d93e2"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-la-data-platform-h-f-80-100-groupe-e-granges-paccot-plexus","hash":"80c294d981d154137272de0aea56a78366946785a48e6faba3829b2e6c4e5447"}
-{"path":"fr/trouver-emploi-fribourg/responsable-de-la-formation-continue-pour-le-personnel-de-l-etat-etat-de-fribourg-ch","hash":"051a1e31c6ce9cd23eab4ce9f43154f9ab9512c380d3d759632c705fd7fc30dd"}
+{"path":"fr/trouver-emploi-fribourg/responsable-de-la-formation-continue-pour-le-personnel-de-l-etat-etat-de-fribourg-ch","hash":"498a05a127e22a902d7b7666fc24c015b2074a9031a298078858a0c47c580298"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-la-formation-du-personnel-de-l-etat-etat-de-fribourg-fribourg","hash":"aeca2f1d1de99a8d4d26caeb6b292ced3629cdbea38e6eeec21135336011a543"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-la-gastronomie-groupe-micarna-courtepin","hash":"ade0471637fd01ecce535fd953e0fec2a30b968afa80769479c99cc0e95e367b"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-la-gastronomie-groupe-micarna-courtepin-q2i56o","hash":"066416c40e9dc11c55ae69c6a37cea834ba82b56c1771ce6a595a07e6fb7985c"}
-{"path":"fr/trouver-emploi-fribourg/responsable-de-la-gouvernance-de-la-securite-de-l-information-des-risques-et-de-la-conformite-m-w-d-liebherr-bulle/","hash":"10ce2663c1c7e36a38971bea4fc572e4600f0e964c8eaec19294acd583dc388b"}
+{"path":"fr/trouver-emploi-fribourg/responsable-de-la-gouvernance-de-la-securite-de-l-information-des-risques-et-de-la-conformite-m-w-d-liebherr-bulle/","hash":"b17cbeb9ef1d9c97da05446d756f661c971d2bbad94540a07a05ea8c37ce1b31"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-la-planification-hospitaliere-etat-de-fribourg-ch","hash":"f727c9dc4b291e53bf1a58e9b66f358cd06691ccf0edd638294000a01c83b30e"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-la-planification-hospitaliere-etat-de-fribourg-fribourg","hash":"b7b59bda9cdc7e03d4975db0a09d6c1e79a4c0be6124ea1a0303416a33f8890d"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-la-production-animale-volaille-micarna-gruppe-courtepin","hash":"15325a0a5538e2081b5c0333e6276e933e0352700d77320115a7964bc72d9b16"}
@@ -15490,6 +15469,7 @@
 {"path":"fr/trouver-emploi-fribourg/responsable-de-secteur-finances-administration-100-m-f-d-caritas-schweiz-zurich-bcfc1e04","hash":"0e225097d33ea9f8db56c357b0ccfeecd5d7e625fc847724d65df0675ad9a8c5"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-secteur-finances-administration-100-m-f-d-caritas-schweiz-zurich-c16cdf69","hash":"172b6ac08b0fe908ecff474c9f0df487fdabc11e8183b6375e255a425820dfcc"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-secteur-finances-administration-100-m-f-d-caritas-schweiz-zurich-d1fed028","hash":"5b67259c79f8da3a4413f025c39c6ad7b839b50aaedfe2d45132d75f0db69bc8"}
+{"path":"fr/trouver-emploi-fribourg/responsable-de-secteur-finances-administration-100-m-f-d-caritas-schweiz-zurich-f8b181b2","hash":"cc6cb142f14ade89094925eabd96fa2215a4743ce394fae37399c48dccdf7362"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-site-m-w-d-sushi-mania-vuadens-fresh-food-beverage-group-vuadens","hash":"9634e9cf708b60dd5276959c50435cb97fbb3c50ec781fe7978495b13b57200a"}
 {"path":"fr/trouver-emploi-fribourg/responsable-de-site-m-w-d-sushi-mania-vuadens-fresh-food-beverage-group-vuadens-8eg3us","hash":"175ac8ee9dff84b724ef1ddcaaf858ef3681c41c88ab1877bed28f35dbadcfa9"}
 {"path":"fr/trouver-emploi-fribourg/responsable-del-team-maintenance-e-assistenza-post-vente-tecnica-edile-m-f-pemsa-bulle/","hash":"dc04d8aea261ba18aa624dd4ef3f25453bfe441624fb42613d465749913d084f"}
@@ -16261,8 +16241,7 @@
 {"path":"fr/trouver-emploi-fribourg/seller-h-f-d-40-fribourg-lidl-svizzera-fribourg","hash":"378f28be737e17fa5c8e9b5f80115730fdaf37674532bb64dd9f6cb5c2827f2f"}
 {"path":"fr/trouver-emploi-fribourg/seller-h-f-d-40-givisiez-lidl-svizzera-givisiez","hash":"6b41949bfbbb8ecf5d2cd8c05619e3a4c62b7f3cdfe8b8c9f5da0a60a0cfdc87"}
 {"path":"fr/trouver-emploi-fribourg/seller-h-f-d-40-marly-lidl-svizzera-marly/","hash":"24fdf7a9df8674373e92637ef1858fb7390943598d3e3fd07e709a05df55e45e"}
-{"path":"fr/trouver-emploi-fribourg/seller-in-cash-registers-services-student-assistance-coop-genossenschaft-wunnewil-flamatt","hash":"4d504efdc2ec77a5445ceb7087f75557ea6576cb2539b10c68815c5e2d2b3f99"}
-{"path":"fr/trouver-emploi-fribourg/seller-in-cash-registers-services-student-assistance-coop-genossenschaft-wunnewil-flamatt-68be0cd6","hash":"ffb325f194d082272413f18b42def6b590b0f45af75ad0e17c2560e94f38cf39"}
+{"path":"fr/trouver-emploi-fribourg/seller-in-cash-registers-services-student-assistance-coop-genossenschaft-wunnewil-flamatt-68be0cd6","hash":"bfa45e78e9ade742e7c0921a5c45e47ccfbec19bdee5c57bc5b143f240191be7"}
 {"path":"fr/trouver-emploi-fribourg/seller-in-cash-registers-services-student-assistance-coop-genossenschaft-zurich-24e43e-2ac8a43f","hash":"8de4f66f63f9de0fce04e3a219138adf22644706f09189e4b3043c4c0ed58869"}
 {"path":"fr/trouver-emploi-fribourg/seller-in-cash-registers-services-student-assistance-coop-genossenschaft-zurich-24e43e-3d44aafc","hash":"5392ed955f67e3f2ca1f0b0dbcbdfe05f0ddab3cc1e1beff3dc4d2e4dd07be45"}
 {"path":"fr/trouver-emploi-fribourg/seller-in-cash-registers-services-student-assistance-coop-genossenschaft-zurich-24e43e-8e8d5c7f","hash":"c49efc819706e6599ad2aef2b464595f8790ec18198097171e80ee1fbf77567a"}
@@ -16876,7 +16855,7 @@
 {"path":"fr/trouver-emploi-fribourg/social-worker-80-fixed-term-in-adliswil-zh-m-f-d-caritas-schweiz-zurich-47332d2c","hash":"ce5bee5c7abfb7449f528cd93d01c2f967b328c6dd2699b78aee1d15645879d1"}
 {"path":"fr/trouver-emploi-fribourg/social-worker-80-fixed-term-in-adliswil-zh-m-f-d-caritas-schweiz-zurich-582e7988","hash":"7f07e7a35d6ca9e8f2b124aa8d3a9735c262a075985f1921c225170814fd174e"}
 {"path":"fr/trouver-emploi-fribourg/social-worker-80-fixed-term-in-adliswil-zh-m-f-d-caritas-schweiz-zurich-855c7af3","hash":"77bca3688682890e442e81dc381efe20ace29b76cd02d874c6bdc10c623e4e6c"}
-{"path":"fr/trouver-emploi-fribourg/social-worker-80-fixed-term-in-adliswil-zh-m-f-d-caritas-schweiz-zurich-8c6aeb95","hash":"a3753e98c39706d544479f59d43392c08707bf62ca8628dcdf6bb2f99cf87514"}
+{"path":"fr/trouver-emploi-fribourg/social-worker-80-fixed-term-in-adliswil-zh-m-f-d-caritas-schweiz-zurich-8c6aeb95","hash":"c03407edcff4c149cd50b52a5b83b3f5312d087342ef8e0ccdd2e9de652ad044"}
 {"path":"fr/trouver-emploi-fribourg/social-worker-80-fixed-term-in-adliswil-zh-m-f-d-caritas-schweiz-zurich-a6d4ecf2","hash":"c7e5d7caece5b6f60475ed2eac320d97ebd4b9e12d12b120e0e4e6c7a7dede27"}
 {"path":"fr/trouver-emploi-fribourg/social-worker-80-fixed-term-in-adliswil-zh-m-f-d-caritas-schweiz-zurich-c6020cb8","hash":"79c3bdc64655622f325e2cf8c751191c3635eb46de76d7e88ac05436f1d8ce62"}
 {"path":"fr/trouver-emploi-fribourg/social-worker-fh-with-excellent-italian-skills-50-60-caritas-schweiz-baden-0d7ab849","hash":"e76b8c5e865972c4c426dce2d43b22826b59ca8f34c5a2be17c758cfcd552900"}
@@ -16956,7 +16935,7 @@
 {"path":"fr/trouver-emploi-fribourg/sozialarbeiter-in-80-befristet-in-adliswil-zh-w-m-d-caritas-schweiz-zurich-9cc54dbc","hash":"30da669108aa1c0c49e2800494e92358b12f72586fa78b55685f44ceebfc5238"}
 {"path":"fr/trouver-emploi-fribourg/sozialarbeiter-in-80-befristet-in-adliswil-zh-w-m-d-caritas-schweiz-zurich-a1f4b9c5","hash":"b6dde2f6a873139dd2db26f6c4c11bee2ef1f4d82176fdb297cb4071c3ccad3d"}
 {"path":"fr/trouver-emploi-fribourg/sozialarbeiter-in-80-befristet-in-adliswil-zh-w-m-d-caritas-schweiz-zurich-d7121dc0","hash":"a5289a400022437834140ff3b9a6753ca23a74e00b5bd99bc7dc3e3df6db62a6"}
-{"path":"fr/trouver-emploi-fribourg/sozialarbeiter-in-80-befristet-in-adliswil-zh-w-m-d-caritas-schweiz-zurich-fc997b89","hash":"0fbb2e0a084ef09adf6d9584f0ff512f551a4722b56481d31757be8e6eeeba68"}
+{"path":"fr/trouver-emploi-fribourg/sozialarbeiter-in-80-befristet-in-adliswil-zh-w-m-d-caritas-schweiz-zurich-fc997b89","hash":"8284a07a475a3a6f8469a1f984b7bc1cd4a2962c83952420eb9afb0ac5274f65"}
 {"path":"fr/trouver-emploi-fribourg/sozialarbeiter-in-familienexterne-betreuung-etat-de-fribourg-ch","hash":"55bca8e0ed39aa8d40b45e0c158fccc65910b2806d12e247d84188c9952d9715"}
 {"path":"fr/trouver-emploi-fribourg/sozialarbeiter-in-familienexterne-betreuung-etat-de-fribourg-ch-01c65c24","hash":"78cb96d8e1e28d57462be1f0786b5dec66ecefd7c0decffff57dae6ba654e1e4"}
 {"path":"fr/trouver-emploi-fribourg/sozialarbeiter-in-familienexterne-betreuung-etat-de-fribourg-ch-02110d99","hash":"9365e7ea6c071ec0382c395443663bd24f2dd37572ca4c3c0cd69797c3088f35"}
@@ -18332,7 +18311,7 @@
 {"path":"fr/trouver-emploi-fribourg/technical-specialist-m-f-x-defense-product-safety-temporary-liebherr-bulle","hash":"87b87c8e0c93167889e4335af578003f6e3770d98666d06c2970603a67ab116a"}
 {"path":"fr/trouver-emploi-fribourg/technical-supporter-technical-supporterin-selecta-kirchberg-murten","hash":"bd740293b904ec847210b0d29746891166f54f43f5f3e94deb033e182d20dae4"}
 {"path":"fr/trouver-emploi-fribourg/technical-technician-80-100-groupe-e-matran-mad-4","hash":"720d5682a92179b565b22bacdcb657426adc1c204e81ba74bccbdf18a8f4a88a"}
-{"path":"fr/trouver-emploi-fribourg/technical-training-manager-otis-fribourg/","hash":"749321ecba479366c7298e8d89c06ef530fb2b5477030befba439283dba47487"}
+{"path":"fr/trouver-emploi-fribourg/technical-training-manager-otis-fribourg/","hash":"8f8fa9f5c13606477e63a27c985bb1f3a3e6cd6f83ad5421accce8531a09d978"}
 {"path":"fr/trouver-emploi-fribourg/technician-dell-assistenza-post-sales-box-doccia-pemsa-fribourg","hash":"948ce044a5e5500c8442f36587e656c3688cbec80db2e419c2e5905a3e86d5f9"}
 {"path":"fr/trouver-emploi-fribourg/technician-m-f-x-liebherr-bulle/","hash":"7ccb3767478839f580e280f4e6c6568cda7f3613a4dcf52f2246cd20b687d2fc"}
 {"path":"fr/trouver-emploi-fribourg/technician-m-w-d-liebherr-bulle/","hash":"ecf772268434fe27ac7be882258da46315988625050cbb6bf9cce9465d9b11be"}
@@ -18353,7 +18332,6 @@
 {"path":"fr/trouver-emploi-fribourg/technicien-de-maintenance-m-w-d-rolex-fribourg","hash":"825d7504bc3d35000ce61e5d4e7dc037f945c35c3e8aa2f995409314390a6602"}
 {"path":"fr/trouver-emploi-fribourg/technicien-de-maintenance-ok-job-sa-succursale-di-mendrisio-1630-bulle-09f7ab42/","hash":"29cc3fcab21cdc73078d8bc3efaf0d6de069e669e8f3846b31f5021c9c0934c6"}
 {"path":"fr/trouver-emploi-fribourg/technicien-de-maintenance-tableaux-electriques-groupe-e-matran-mad-4","hash":"fe888ff68f8ad6a9346f1b39d4a753e72757b4e1a9a0a7b3832d64e5df7f75ea"}
-{"path":"fr/trouver-emploi-fribourg/technicien-de-maintenance-tableaux-electriques-groupe-e-matran-mad-4-69810c85","hash":"c100b0f8fc2914544b0ffbc1dd6857f0efe2979a3df777c39400fb3ac7160723"}
 {"path":"fr/trouver-emploi-fribourg/technicien-de-projets-chef-de-projets-m-f-d-80-100-schindler-fribourg/","hash":"b59b456efbc7a560c4174f0251a4654b0f6619749f174dc8bea94bc19115d62f"}
 {"path":"fr/trouver-emploi-fribourg/technicien-de-projets-chef-de-projets-schindler-fribourg","hash":"9b43f7cbc0ee0e0f6db64febf6e70595ec8c8e7f073af8d5d159e927578e21bc"}
 {"path":"fr/trouver-emploi-fribourg/technicien-de-service-100-anker-swiss-ticino-ag-wunnewil-e19ad3f7/","hash":"f7dfb3927beaa48b50221588b8aba1ed698efd5d50b21f9a4f1addb70bbfc2bf"}
@@ -18621,7 +18599,7 @@
 {"path":"fr/trouver-emploi-fribourg/tirocinante-regulatory-affairs-roche-central-singapore","hash":"ea02e22d83b0701003d90ed4176cb76b05aa9a724a0589f191bcd679bb3038b8"}
 {"path":"fr/trouver-emploi-fribourg/tirocinante-supply-chain-richemont-bellevue","hash":"d2d74e7a39d6c29386dd0ee0e68aa68517876ea74f5aaf186690737cc477e206"}
 {"path":"fr/trouver-emploi-fribourg/tirocinante-triennale-o-magistrale-data-scientist-etat-de-fribourg-fribourg","hash":"34c458d91d0630ea7c6c69d47b8c616e331629505fa82d23875b18dcd2b13212"}
-{"path":"fr/trouver-emploi-fribourg/tirocinio-come-ingegnere-delle-soluzioni-di-supply-chain-cartier-villars-sur-glane/","hash":"b3eaa22bfd34a8dff14526beed07e66e6f2a661195abd744c2c12fd29307fc5e"}
+{"path":"fr/trouver-emploi-fribourg/tirocinio-come-ingegnere-delle-soluzioni-di-supply-chain-cartier-villars-sur-glane/","hash":"a625b33d9e46988dfb07dd22a8984f38f9d08a9c1b2b50093aba635affd0e5dd"}
 {"path":"fr/trouver-emploi-fribourg/tirocinio-di-maturita-3-1-servizi-amministrazione-friburgo-banque-migros-fribourg/","hash":"ddbb3e7d7854369c3bc0e02a0868de9095311323f4e23248e0ab63e14fbcf9af"}
 {"path":"fr/trouver-emploi-fribourg/tirocinio-in-supply-chain-richemont-bellevue","hash":"99f15031260a1f64330877f17964c6d37d293a720149dad3889d22622b0532e7"}
 {"path":"fr/trouver-emploi-fribourg/tirocinio-m-a-richemont-bellevue","hash":"4d73ac8afb04b237980437350c1cd28211d58f8a00e9510df7a76714664e6e8b"}
@@ -18703,6 +18681,7 @@
 {"path":"fr/trouver-emploi-fribourg/travailleur-social-80-contrat-a-duree-determinee-a-adliswil-zh-h-f-caritas-schweiz-zurich-10578012","hash":"76b710c9ac4c343e2675fd02656fb971442760964017d807ea7d14716bb07db7"}
 {"path":"fr/trouver-emploi-fribourg/travailleur-social-80-contrat-a-duree-determinee-a-adliswil-zh-h-f-caritas-schweiz-zurich-13b72e40","hash":"a523de8a0adec723400818acdd9ad7f16466a3b9e997720862b3a295f1288c3f"}
 {"path":"fr/trouver-emploi-fribourg/travailleur-social-80-contrat-a-duree-determinee-a-adliswil-zh-h-f-caritas-schweiz-zurich-230163f6","hash":"9e08252850ceb6a3ee4e06003b44a44bfd1ba06354fc59c3c95d8726e9bb5baf"}
+{"path":"fr/trouver-emploi-fribourg/travailleur-social-80-contrat-a-duree-determinee-a-adliswil-zh-h-f-caritas-schweiz-zurich-549d2bcc","hash":"eac86fe6428ba71d106d229363ce0b1a04f39a570fdc134fb06aadebb5883981"}
 {"path":"fr/trouver-emploi-fribourg/travailleur-social-80-contrat-a-duree-determinee-a-adliswil-zh-h-f-caritas-schweiz-zurich-61898b3d","hash":"2e058bf156312dfa07b32776a85c7c031bb9d69eba40f5c14a4f7f1274b3caab"}
 {"path":"fr/trouver-emploi-fribourg/travailleur-social-80-contrat-a-duree-determinee-a-adliswil-zh-h-f-caritas-schweiz-zurich-6209bc1c","hash":"696290ed25bbdd529475ac1d26a2e8d55974fae0c7c718c201f9ef80f6f5cd51"}
 {"path":"fr/trouver-emploi-fribourg/travailleur-social-80-contrat-a-duree-determinee-a-adliswil-zh-h-f-caritas-schweiz-zurich-88d78998","hash":"cb4776baf5fba941cb9412d4403e566fc96c80eed4142ded98a99ad8ce32ac34"}
@@ -18845,10 +18824,10 @@
 {"path":"fr/trouver-emploi-fribourg/vendeur-d-aide-dans-la-nourriture-non-alimentaire-otto-s-ag-dudingen","hash":"049714b18d3dba7ea03b9064897023934f272bf87a25874e2ef027d62dbc3002"}
 {"path":"fr/trouver-emploi-fribourg/vendeur-dans-la-nourriture-coop-genossenschaft-kerzers","hash":"bfc026dbfa423dde04c4bc4c678328feae7d245161890ed53c304b97cb32224c"}
 {"path":"fr/trouver-emploi-fribourg/vendeur-dans-la-nourriture-coop-genossenschaft-wunnewil-flamatt","hash":"00dc12f162d7539e009c29c2f2e9658aa52e2cd0cedf942f8a55c0e8596e8d9c"}
-{"path":"fr/trouver-emploi-fribourg/vendeur-dans-les-caisses-enregistreuses-services-assistance-aux-etudiants-coop-genossenschaft-wunnewil-flamatt","hash":"02d26dc99f7b83e9d0d4d253277a121d518a7724854319ef50f9803236601c8a"}
+{"path":"fr/trouver-emploi-fribourg/vendeur-dans-les-caisses-enregistreuses-services-assistance-aux-etudiants-coop-genossenschaft-wunnewil-flamatt","hash":"6d4aa9912f55e176ad3601d7f31d172858941e50d3bf10a57753bbbfbf59f840"}
 {"path":"fr/trouver-emploi-fribourg/vendeur-dans-les-caisses-enregistreuses-services-assistance-aux-etudiants-coop-genossenschaft-wunnewil-flamatt-25c71509","hash":"350ba0126d87e700a91fc31ac2edb0d93880cdaed9c77e39cab0905a1acabdec"}
 {"path":"fr/trouver-emploi-fribourg/vendeur-dans-les-caisses-enregistreuses-services-assistance-aux-etudiants-coop-genossenschaft-wunnewil-flamatt-53ad080c","hash":"6f53c24c1aa48cb92679065a3f9b1a687304ace1d91aa1f962db15f4c82323d7"}
-{"path":"fr/trouver-emploi-fribourg/vendeur-dans-les-caisses-enregistreuses-services-assistance-aux-etudiants-coop-genossenschaft-wunnewil-flamatt-c75c0adb","hash":"88bf1ff86d22a549001725add58cda073fcf365d2531df250e5779065cc76d03"}
+{"path":"fr/trouver-emploi-fribourg/vendeur-dans-les-caisses-enregistreuses-services-assistance-aux-etudiants-coop-genossenschaft-wunnewil-flamatt-c75c0adb","hash":"204cdab0ef4d0266987d7e79382f082ff57db3193d331e84cb2a9873d33f9e84"}
 {"path":"fr/trouver-emploi-fribourg/vendeur-dans-les-caisses-enregistreuses-services-assistance-aux-etudiants-coop-genossenschaft-zurich-24e43e-038d668c","hash":"8005fc927f603d48330d997862572d94e707fbeb490401de54e24bd631aa1c99"}
 {"path":"fr/trouver-emploi-fribourg/vendeur-dans-les-caisses-enregistreuses-services-assistance-aux-etudiants-coop-genossenschaft-zurich-24e43e-e43a8845","hash":"c891e8b427586a30770f672189d9192e9c5e59c580ba27caed5af9d266a134c4"}
 {"path":"fr/trouver-emploi-fribourg/vendeur-dans-les-caisses-enregistreuses-services-assistance-aux-etudiants-coop-genossenschaft-zurich-24e43e-eb32c007","hash":"005b56181d9d3414592c48cd777ab2c1925344aeb31e1d83407f67dea5b97622"}
@@ -19067,7 +19046,7 @@
 {"path":"fr/trouver-emploi-fribourg/venditore-in-registratori-di-cassa-servizi-assistenza-agli-studenti-coop-genossensc-osc941-2ede5da3","hash":"ee1d3200aab22637980db436b244441018ce42ff46c0f18964e9cb8a3c302e42"}
 {"path":"fr/trouver-emploi-fribourg/venditore-in-registratori-di-cassa-servizi-assistenza-agli-studenti-coop-genossensc-osc941-b89b87dd","hash":"8da4df7017293751ed4af3a165ea2ea3e4beb5850b06803b3d763f5da5001fa5"}
 {"path":"fr/trouver-emploi-fribourg/venditore-in-registratori-di-cassa-servizi-assistenza-agli-studenti-coop-genossensc-osc941-e5b928a4","hash":"40ca06dcc570383d484a5306fb8fc553d7f54156d8eb2ef116ddb544002adfc5"}
-{"path":"fr/trouver-emploi-fribourg/venditore-in-registratori-di-cassa-servizi-assistenza-agli-studenti-coop-genossenschaft-wunnewil-flamatt-49888593","hash":"a0f10d13cb3df3512ee33247b12e9e0bb9164adb1221fe97b2428d03d76c65fa"}
+{"path":"fr/trouver-emploi-fribourg/venditore-in-registratori-di-cassa-servizi-assistenza-agli-studenti-coop-genossenschaft-wunnewil-flamatt-49888593","hash":"f22afe95a064bf22f0ee43a12c4c8366dfe2b222f6f402ed309f91c9d47f2e84"}
 {"path":"fr/trouver-emploi-fribourg/venditore-in-registratori-di-cassa-servizi-assistenza-agli-studenti-coop-genossenschaft-wunnewil-flamatt-6b913c92","hash":"6ad0c9d076765ce46692ad554a5759159f7d2181201db5cc59a74499aea7b12e"}
 {"path":"fr/trouver-emploi-fribourg/venditore-in-registratori-di-cassa-servizi-assistenza-agli-studenti-coop-genossenschaft-wunnewil-flamatt-d3784aa9","hash":"bce6a32c294cce4e4f96da9944edc1e03bf38970c360846774af5e8cc7c52f86"}
 {"path":"fr/trouver-emploi-fribourg/venditore-in-registratori-di-cassa-servizi-assistenza-agli-studenti-coop-genossenschaft-zurich-24e43e-935699aa","hash":"601389a86bf694d7e282577cc1492f6604851f2127007b9f347efd7ea0b865ec"}
@@ -19256,10 +19235,10 @@
 {"path":"fr/trouver-emploi-fribourg/verkaufer-in-genossenschaft-migros-neuenburg-freiburg-dudingen/","hash":"a720d05e27a2599c4df90a5e8d00211aaa878d30e1d84c8867e911e168e90ed3"}
 {"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-coop-murten-freiburg","hash":"d022ef6a1a0482fb40b89fa0155a890817629d70206350808daafc8acb4340c9"}
 {"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-coop-murten-freiburg-i04ifg","hash":"9d30dda580569dc630aaa64b853ce44b9d6a624afdd7434f8ce7dbca44a4afba"}
-{"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-studentenaushilfe-coop-genossenschaft-wunnewil-flamatt-freiburg","hash":"84c15742c07e24cca6cf6bc7a310d796cae0334a9fbace88f0679952f9a8c719"}
-{"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-studentenaushilfe-coop-genossenschaft-wunnewil-flamatt-freiburg-238e985c","hash":"b029c379ca0316c77ff00a75b7fb4afa8f10a097bc14d28210bc6220da6b76f4"}
-{"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-studentenaushilfe-coop-genossenschaft-wunnewil-flamatt-freiburg-488423a3","hash":"06714f7159752f7030f31dac9bf2ff433d9c7cc2f4a8c6da61a008e151241dbb"}
-{"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-studentenaushilfe-coop-genossenschaft-wunnewil-flamatt-freiburg-50u78n","hash":"f00ee87cf70e98c3b945ceb7630dbfd58fd69574801fb7f65cd09aab3eb1673e"}
+{"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-studentenaushilfe-coop-genossenschaft-wunnewil-flamatt-freiburg","hash":"6fb0b85b7283d0b09b45ad2ebfbf4f7fc9861e3d45bc39670de2912c01c424ca"}
+{"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-studentenaushilfe-coop-genossenschaft-wunnewil-flamatt-freiburg-238e985c","hash":"f2ff0ae305543069d91dd733d2289b10b497a65efe81388db812e42e306391f9"}
+{"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-studentenaushilfe-coop-genossenschaft-wunnewil-flamatt-freiburg-488423a3","hash":"aa9b218fd42e29138a76a2223e28a60e1f6ab758608b227d32bbb439a5a9f99c"}
+{"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-studentenaushilfe-coop-genossenschaft-wunnewil-flamatt-freiburg-50u78n","hash":"b8cf6ee8a9c11fbef5dada29b46c33be9533cd54cd438bb320f8393f55dc7cfc"}
 {"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-studentenaushilfe-coop-genossenschaft-wunnewil-flamatt-freiburg-50u78n-b918f62c","hash":"25504f97ccf61cc3230951b5ab98733c8c42941394d1b9cff0ea655ccc053544"}
 {"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-studentenaushilfe-coop-genossenschaft-wunnewil-flamatt-freiburg-fa29bb97","hash":"e4072437db734316466960cc8e2622c9660782026e4440f1877f5e189050b51e"}
 {"path":"fr/trouver-emploi-fribourg/verkaufer-in-kassen-services-studentenaushilfe-coop-zurich-osc941-535d84e3","hash":"ede57bdf765a88acf291e8e5611d144a7dedc8a8277e6bb9d8a5678a698647ae"}
@@ -22072,9 +22051,8 @@
 {"path":"fr/trouver-emploi-fribourg/recherche-enseignement-fribourg/","hash":"4513f8a49755bb2fffb297b09e1231949d91e4a1c2623a4ed4d67874e4c6deba"}
 {"path":"fr/trouver-emploi-fribourg/recherche-enseigner-chur/","hash":"5a4e73b38ee7f42b3b91521f094460a8a586627178414a763906e9da3fdc666b"}
 {"path":"fr/trouver-emploi-fribourg/recherche-environ-schaffhausen/","hash":"1c9927b4af3a391e6ddf27d0373dc74b89f5afbd988b0414c6fc834a6c9a93df"}
-{"path":"fr/trouver-emploi-fribourg/recherche-environnements-chiasso/","hash":"7e277016ee6b190a7833b74db012360c000b9a1a38562f5cc879b00407c88cac"}
-{"path":"fr/trouver-emploi-fribourg/recherche-environnements-lugano/","hash":"fdf770911b761776432f885edfac74420b376984aa09e75907853b251df95a08"}
-{"path":"fr/trouver-emploi-fribourg/recherche-environnements-zurich/","hash":"b8d2d7be9451751fddb41f6cc6b336a1cc0f68ce0984117d55bb992b215bd4b7"}
+{"path":"fr/trouver-emploi-fribourg/recherche-environnements-chiasso/","hash":"215d35ae9faa4be30fd2b4adfa36b1b35ee4846f2726740287332f971d8b9383"}
+{"path":"fr/trouver-emploi-fribourg/recherche-environnements-lugano/","hash":"88a52b70930b126ec34015c9fcdcfd69dc4b188a051aea122d91e9a76fb8bbe3"}
 {"path":"fr/trouver-emploi-fribourg/recherche-epfl-fribourg/","hash":"38dd9dd16cab4f5a1f8e88cbb23924a1bb6afac540081cc0439dd819196cff2b"}
 {"path":"fr/trouver-emploi-fribourg/recherche-etat-fribourg/","hash":"c9b403f795ffedef6fc7a95728b8e20d0db1a0504d018dfa41b94c85de6c732b"}
 {"path":"fr/trouver-emploi-fribourg/recherche-etats-bern/","hash":"a352423d4053a9294f8c27505ca749c1a8d2dfd1ffa663e126ad054d68c70f57"}
@@ -22182,7 +22160,7 @@
 {"path":"fr/trouver-emploi-fribourg/recherche-installations-fribourg/","hash":"280b75fc5a64f044a247cccdb88967f8a75d6c13fe4fdebfe1dd832f50869927"}
 {"path":"fr/trouver-emploi-fribourg/recherche-installatrice-attalens/","hash":"bd947ff52534c2ee8d006e415500f655b8aeaf52008826e00477512261ced449"}
 {"path":"fr/trouver-emploi-fribourg/recherche-instrumentiste-fribourg/","hash":"db2f5aeb519210c59c909bc339203aebd650300680ee11e77edc32d6430a0f9f"}
-{"path":"fr/trouver-emploi-fribourg/recherche-insurance-fribourg/","hash":"2161ab19394aefcea57738ce37b9001c90d7dc1e48254cd24ef444ddebfcc751"}
+{"path":"fr/trouver-emploi-fribourg/recherche-insurance-fribourg/","hash":"04f3f3b21c9313bc598257483ad0a906fb180a468d1c3a3a09338e487d4214e4"}
 {"path":"fr/trouver-emploi-fribourg/recherche-intendance-fribourg/","hash":"363158918e5aceb0379db9ac4706d069dd57678f250cd0b1597a91e3086618a1"}
 {"path":"fr/trouver-emploi-fribourg/recherche-interne-fribourg/","hash":"6b65d60cdf39c5fa194577afb71381582dcf6195ce1eaff37e0d37ee63e67cf1"}
 {"path":"fr/trouver-emploi-fribourg/recherche-interne-lausanne/","hash":"7dd5876394b08081ef56270fe81a12f08e8cc3265cc6cd33dbdced3831e72bf8"}
@@ -22599,4 +22577,4 @@
 {"path":"fr/trouver-emploi-fribourg/justice-of-the-peace-of-the-lake-etat-de-fribourg-morat/","hash":"ea7b0691999999cd7dfa5c9ef0609b715cb6f8b0f8f7ac73124759d061bc31e7"}
 {"path":"fr/trouver-emploi-fribourg/manor-mitarbeiter-in-kasse-50-emmen/","hash":"0efd6f7428790ac97f60f91a0c0bbfebbd58bff8c8e4e6b806c1c1628aa87415"}
 {"path":"fr/trouver-emploi-fribourg/recherche-production-la-chaux-de-fonds/","hash":"18177b27ed6927488ef77ca57b40a20f9862b70c51a9761c73a7831cf349563b"}
-{"type":"footer","counts":{"total":22593,"byKind":{"active-job":731,"expired-soft-landing":20288,"legacy-slug-bridge":694,"previous-slugs-full-content":28,"cross-locale-reconciliation":41,"related-search-cluster":808,"related-search-sitemap":0,"cf-hot-404-bridge":3}},"jobsSeoEmitterFingerprint":{"active-job":"b24a156c1d80eaa01c60931f8f9858aed15188fbcc3b91cb7f81c1476f3bdf3d","cross-locale-reconciliation":"a93694b3f5004d1bd9e731024bf12df17b7355756f146100fb7929077b379314","expired-soft-landing":"9bf09fe68794e588ecb31fbb7d25500a65996831134ba71b67ea8637d944cdba","legacy-slug-bridge":"8ff70a73d666cd72354e220f0ca41179e9a9e79bfb28de41b2473d23a130eaa3","previous-slugs-full-content":"86cd639c886d65e19346abc9aa3e07f282c47189073f3890ff5ecde0660aef55"},"renderFingerprint":{"active-job":"b24a156c1d80eaa01c60931f8f9858aed15188fbcc3b91cb7f81c1476f3bdf3d","expired-soft-landing":"9bf09fe68794e588ecb31fbb7d25500a65996831134ba71b67ea8637d944cdba","legacy-slug-bridge":"8ff70a73d666cd72354e220f0ca41179e9a9e79bfb28de41b2473d23a130eaa3","previous-slugs-full-content":"86cd639c886d65e19346abc9aa3e07f282c47189073f3890ff5ecde0660aef55","cross-locale-reconciliation":"a93694b3f5004d1bd9e731024bf12df17b7355756f146100fb7929077b379314"}}
+{"type":"footer","counts":{"total":22571,"byKind":{"active-job":731,"expired-soft-landing":20267,"legacy-slug-bridge":694,"previous-slugs-full-content":28,"cross-locale-reconciliation":41,"related-search-cluster":807,"related-search-sitemap":0,"cf-hot-404-bridge":3}},"jobsSeoEmitterFingerprint":{"active-job":"b24a156c1d80eaa01c60931f8f9858aed15188fbcc3b91cb7f81c1476f3bdf3d","cross-locale-reconciliation":"a93694b3f5004d1bd9e731024bf12df17b7355756f146100fb7929077b379314","expired-soft-landing":"9bf09fe68794e588ecb31fbb7d25500a65996831134ba71b67ea8637d944cdba","legacy-slug-bridge":"8ff70a73d666cd72354e220f0ca41179e9a9e79bfb28de41b2473d23a130eaa3","previous-slugs-full-content":"86cd639c886d65e19346abc9aa3e07f282c47189073f3890ff5ecde0660aef55"},"renderFingerprint":{"active-job":"b24a156c1d80eaa01c60931f8f9858aed15188fbcc3b91cb7f81c1476f3bdf3d","expired-soft-landing":"9bf09fe68794e588ecb31fbb7d25500a65996831134ba71b67ea8637d944cdba","legacy-slug-bridge":"8ff70a73d666cd72354e220f0ca41179e9a9e79bfb28de41b2473d23a130eaa3","previous-slugs-full-content":"86cd639c886d65e19346abc9aa3e07f282c47189073f3890ff5ecde0660aef55","cross-locale-reconciliation":"a93694b3f5004d1bd9e731024bf12df17b7355756f146100fb7929077b379314"}}
